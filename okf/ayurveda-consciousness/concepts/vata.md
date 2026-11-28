@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: ayurveda-consciousness
-bundle_version: "0.11.1"
+bundle_version: "0.11.2"
 id: vata
 title: Vāta
 iast: Vāta
@@ -33,6 +33,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T16:44:10-05:00
 sources:
   - id: charaka-samhita
     resource: references/charaka-samhita.md

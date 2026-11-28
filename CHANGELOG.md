@@ -2,6 +2,43 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-11-28 — `ayurveda-consciousness` 0.11.2: human-verified, the sixth bundle at Level 3
+
+**The human verifier reviewed all 34 `ayurveda-consciousness` documents and recorded `verified:` on each. `verified(human:)` moves 137/448 → 171/448; Level 3 moves 5/13 → 6/13.** Released as `bundle/ayurveda-consciousness/v0.11.2`.
+
+### Before the review
+
+A pre-read check of every file a reader sees, including the three index files, found three defects. They were corrected in a text-only commit, `0e26ef0` (VERSIONING.md change type 1, `viz.html` regenerated), before any document was confirmed:
+- `prajñāpāradha` for *prajñāparādha* (the long ā on the wrong syllable) in `ayus.md`, `charaka-samhita.md` and `references/index.md`;
+- `ones` for *one's* in `vikriti.md`, `prajnaparadha.md` and `concepts/index.md`;
+- the bundle-root index's cross-bundle notes on prakṛti and the guṇas now name `sankhya-darshana` (v0.13), published after this bundle.
+
+All 26 Devanagari headings were checked against their IAST and found correct.
+
+### The review
+
+Each of the 26 Concepts and 8 References was read in full against its text at `0e26ef0`, using the same blob-bound procedure as the five releases before it. Confirmations ran between 16:25 and 16:50 (−05:00) on 2026-11-28. The review returned no change requests.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The first check passed on 33 of 34: `bhavaprakasha.md` carried the `at` of an earlier Confirm. The verifier corrected it by hand, and the recheck passed on 34 of 34.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/ayurveda-consciousness/**` (34) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.11.1 → 0.11.2 |
+| `okf/ayurveda-consciousness/index.md` | `bundle_version` 0.11.2 and the release mention |
+| `PROFILE.md` | §5 Level 3 row **6 / 13**, from the checker; a paragraph recording the sixth bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `ayurveda-consciousness`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.11.2; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `ayurveda-consciousness` ✓ at every level, **L3 6/13**, trust line `verified(human:) 171/448 · required set 171/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other seven bundles wait only for their human review.
+
 ## 2026-11-28 — `yoga-darshana` 0.2.3: human-verified, the fifth bundle at Level 3
 
 **The human verifier reviewed all 32 `yoga-darshana` documents and recorded `verified:` on each. `verified(human:)` moves 105/448 → 137/448; Level 3 moves 4/13 → 5/13.** Released as `bundle/yoga-darshana/v0.2.3`.

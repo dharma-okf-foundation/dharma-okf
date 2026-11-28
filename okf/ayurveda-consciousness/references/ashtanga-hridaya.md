@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: ayurveda-consciousness
-bundle_version: "0.11.1"
+bundle_version: "0.11.2"
 id: ashtanga-hridaya
 title: Aṣṭāṅga Hṛdaya (Vāgbhaṭa)
 description: 'Vāgbhaṭa synthesis of the Charaka and Suśruta traditions in polished verse, the standard teaching text, source of the tridoṣa summary, the daily and seasonal regimens, and the formation of āma.'
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T16:47:10-05:00
 license: CC BY-SA 4.0
 ---
 

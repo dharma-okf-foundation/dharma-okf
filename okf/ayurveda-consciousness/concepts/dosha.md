@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: ayurveda-consciousness
-bundle_version: "0.11.1"
+bundle_version: "0.11.2"
 id: dosha
 title: Doṣa
 iast: Doṣa
@@ -36,6 +36,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T16:27:53-05:00
 sources:
   - id: ashtanga-hridaya
     resource: references/ashtanga-hridaya.md

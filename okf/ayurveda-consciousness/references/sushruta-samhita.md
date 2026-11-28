@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: ayurveda-consciousness
-bundle_version: "0.11.1"
+bundle_version: "0.11.2"
 id: sushruta-samhita
 title: Suśruta Saṃhitā
 description: 'The foundational compendium of the surgical school, source of the canonical positive definition of health (svastha, Sūtrasthāna 15.41), the doctrine of para and apara ojas, and the five-fold enumeration of purification that includes bloodletting.'
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T16:50:07-05:00
 license: CC BY-SA 4.0
 ---
 

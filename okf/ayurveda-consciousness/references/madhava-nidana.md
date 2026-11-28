@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: ayurveda-consciousness
-bundle_version: "0.11.1"
+bundle_version: "0.11.2"
 id: madhava-nidana
 title: Mādhava Nidāna
 description: 'The classical manual of diagnosis and pathology (nidāna), standard reference for disease definition and the staging of pathogenesis the doṣa-āma-srotas vocabulary of this bundle feeds into.'
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T16:49:43-05:00
 license: CC BY-SA 4.0
 ---
 
