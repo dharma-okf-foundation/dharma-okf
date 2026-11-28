@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: yoga-darshana
-bundle_version: "0.2.2"
+bundle_version: "0.2.3"
 id: samprajnata-samadhi
 title: "Samprajñāta Samādhi"
 iast: "Samprajñāta Samādhi"
@@ -48,6 +48,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-20T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T15:46:35-05:00
 sources:
   - id: yoga-sutras
     resource: references/yoga-sutras.md

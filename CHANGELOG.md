@@ -2,6 +2,36 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-11-28 — `yoga-darshana` 0.2.3: human-verified, the fifth bundle at Level 3
+
+**The human verifier reviewed all 32 `yoga-darshana` documents and recorded `verified:` on each. `verified(human:)` moves 105/448 → 137/448; Level 3 moves 4/13 → 5/13.** Released as `bundle/yoga-darshana/v0.2.3`.
+
+### The review
+
+Each of the 26 Concepts and 6 References was read in full against its text at `c2d8744`, using the same blob-bound procedure as the four releases before it. Confirmations ran from 2026-11-27 13:30 to 2026-11-28 15:46 (−05:00). The bundle passed the apostrophe pre-flight before it was presented.
+
+The review returned **one change request**. In `samprajnata-samadhi.md`, two Devanagari section headings had vowel-length errors: `साविर्तक` for Savitarka and `सावीचार` for Savicāra. The prefix *sa-* ("with") stays short before a consonant, and *vi-* is short in both words. The headings were corrected to `सवितर्क` and `सविचार` in a text-only commit, `29ef0bb` (VERSIONING.md change type 1, `viz.html` regenerated). The verifier then re-reviewed that document against its corrected text, shown with Was/Now lines, and confirmed it. No other file in the corpus carried either spelling.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The first check passed on 30 of the 31 blocks pasted: `dvesha.md` carried the verifier address in different letter case. The verifier corrected it by hand, and the recheck passed on 32 of 32.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/yoga-darshana/**` (32) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.2.2 → 0.2.3 |
+| `okf/yoga-darshana/index.md` | `bundle_version` 0.2.3 and the two release mentions; three stale notes in the *Bundle Metadata* block corrected: `okf_schema` 0.1 → 0.2 (the bundle is on OKF v0.2), `primary_sources` adds the Bhagavad Gītā and Haṭha Yoga Pradīpikā (6 sources, matching `references/`), `related_bundles` adds `sankhya-darshana` v0.13 |
+| `PROFILE.md` | §5 Level 3 row **5 / 13**, from the checker; a paragraph recording the fifth bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `yoga-darshana`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.2.3; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `yoga-darshana` ✓ at every level, **L3 5/13**, trust line `verified(human:) 137/448 · required set 137/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other eight bundles wait only for their human review.
+
 ## 2026-11-26 — `sankhya-darshana` 0.13.5: human-verified, the fourth bundle at Level 3
 
 **The human verifier reviewed all 28 `sankhya-darshana` documents and recorded `verified:` on each. `verified(human:)` moves 77/448 → 105/448; Level 3 moves 3/13 → 4/13.** Released as `bundle/sankhya-darshana/v0.13.5`.

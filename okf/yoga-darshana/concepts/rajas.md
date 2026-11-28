@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: yoga-darshana
-bundle_version: "0.2.2"
+bundle_version: "0.2.3"
 id: rajas
 title: "Rajas"
 iast: "Rajas"
@@ -46,6 +46,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-20T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-27T16:25:55-05:00
 sources:
   - id: yoga-sutras
     resource: references/yoga-sutras.md

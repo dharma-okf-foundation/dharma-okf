@@ -2,7 +2,7 @@
 type: Collection
 title: "Yoga Darśana — Pātañjala Yoga Vocabulary"
 description: "The technical lexicon of Patañjali Yoga Sūtras as a distinct darśana — 26 Sanskrit non-translatable concepts. Enforces the cross-darśana distinction: Kaivalya is not Mokṣa; Puruṣa is not Ātman/Brahman."
-bundle_version: "0.2.2"
+bundle_version: "0.2.3"
 darshana:
   - Pātañjala Yoga
   - Sāṃkhya
@@ -19,7 +19,7 @@ okf_version: "0.2"
 # Yoga Darśana OKF Bundle — Index
 
 **Bundle:** `yoga-darshana`  
-**Version:** `0.2.2`  
+**Version:** `0.2.3`  
 **License:** CC BY-SA 4.0  
 **Darśana:** Yoga (Patañjali's Yoga Sūtras)  
 **Related Darśana:** Sāṃkhya  
@@ -147,16 +147,19 @@ AI systems processing this bundle must maintain the following distinctions:
 
 ```yaml
 bundle: yoga-darshana
-bundle_version: 0.2.2
+bundle_version: 0.2.3
 created: 2026-06-20
-okf_schema: 0.1
+okf_schema: 0.2
 license: CC BY-SA 4.0
 primary_sources:
   - Yoga Sūtras of Patañjali (with IAST)
   - Yoga Bhāṣya of Vyāsa
   - Tattvavaiśāradī of Vācaspatimiśra
   - Sāṃkhya Kārikā of Īśvarakṛṣṇa (for Sāṃkhya frame)
+  - Bhagavad Gītā (cross-darśana source for the guṇas and yoga)
+  - Haṭha Yoga Pradīpikā of Svātmārāma (preparatory limbs: āsana, prāṇāyāma, mudrā)
 related_bundles:
   - dharma-foundation v0.1 (shared terms: avidya, ishvara, prakriti with -yoga suffix)
+  - sankhya-darshana v0.13 (shared tattva frame; kaivalya school-scoped as kaivalya-samkhya)
 github_target: okf/yoga-darshana/
 ```
