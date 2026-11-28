@@ -18,7 +18,7 @@ tags:
 - consciousness
 not:
 - term: 'sin'
-  why: 'Sin requires a lawgiver offended and a soul stained. Prajñāparādha is an etiological category: action against ones own available knowledge, committed when dhī (judgment), dhṛti (restraint), and smṛti (recall) are deranged, with disease as its lawful consequence. The register is medical causation, not divine offense.'
+  why: 'Sin requires a lawgiver offended and a soul stained. Prajñāparādha is an etiological category: action against one''s own available knowledge, committed when dhī (judgment), dhṛti (restraint), and smṛti (recall) are deranged, with disease as its lawful consequence. The register is medical causation, not divine offense.'
   instead: 'Render prajñāparādha as offense against wisdom, the cognitive failure that causes disease, and keep the Sanskrit term.'
 - term: 'ignorance in general'
   why: 'The concept is sharper than not-knowing. The person KNOWS better and acts otherwise because the three faculties that would have applied the knowledge are impaired. It is a failure of applied cognition, which is what makes it correctable by training rather than by information alone.'

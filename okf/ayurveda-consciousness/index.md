@@ -21,11 +21,11 @@ This bundle is **descriptive** vocabulary, **not medical advice**. It documents 
 
 ## A Structural Note (first samhitā bundle)
 
-This is the first bundle in the corpus whose primary sources are samhitās (medical compendia), not darśana root-texts. **Āyurveda borrows its metaphysical scaffolding from Sāṃkhya and Vaiśeṣika** (Charaka Śārīrasthāna runs on Sāṃkhya categories); this bundle does **not** re-import that metaphysics. Cosmological prakṛti and the three guṇas live in **cosmology-creation (v0.7)**; Vaiśeṣika ontology lives in **nyaya-vaisheshika (v0.9)**. Here every term is taken in its medical role.
+This is the first bundle in the corpus whose primary sources are samhitās (medical compendia), not darśana root-texts. **Āyurveda borrows its metaphysical scaffolding from Sāṃkhya and Vaiśeṣika** (Charaka Śārīrasthāna runs on Sāṃkhya categories); this bundle does **not** re-import that metaphysics. Cosmological prakṛti and the three guṇas live in **cosmology-creation (v0.7)**, and Sāṃkhya's own prakṛti and guṇa doctrine in **sankhya-darshana (v0.13)**; Vaiśeṣika ontology lives in **nyaya-vaisheshika (v0.9)**. Here every term is taken in its medical role.
 
 ## Cross-Bundle Warnings
 
-- **prakṛti (the sharp one):** here it is individual constitution (`school_scope: ayurveda`), NOT the Sāṃkhya primordial materiality of **dharma-foundation (v0.1)**. Same word, different referent.
+- **prakṛti (the sharp one):** here it is individual constitution (`school_scope: ayurveda`), NOT the Sāṃkhya primordial materiality of **dharma-foundation (v0.1)** and **sankhya-darshana (v0.13)**. Same word, different referent.
 - **guṇa, third referent:** the twenty gurvādi pharmacological properties here, vs the Vaiśeṣika category of quality (**v0.9**) and the three cosmological strands (**v0.7**). No single canonical home; school-contrast throughout.
 - **rasa:** the six tastes and the first dhātu here, vs the aesthetic-devotional rasa folded into bhāva in **bhakti-marga (v0.4)**.
 - **karma, fourth sense:** *pañcakarma* uses karma as therapeutic procedure, alongside moral action (**v0.1**), Vaiśeṣika motion (**v0.9**), and the enjoined ritual act (**v0.10**).

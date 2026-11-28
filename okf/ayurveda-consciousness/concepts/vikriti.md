@@ -6,7 +6,7 @@ id: vikriti
 title: Vikṛti
 iast: Vikṛti
 devanagari: विकृति
-description: 'The current deviation from ones constitutional baseline, the actual object of diagnosis and treatment; NOT a second body type, NOT interchangeable with prakṛti, NOT a permanent condition.'
+description: 'The current deviation from one''s constitutional baseline, the actual object of diagnosis and treatment; NOT a second body type, NOT interchangeable with prakṛti, NOT a permanent condition.'
 darshana:
 - Āyurveda
 text_source: Charaka Vimānasthāna 8
