@@ -84,14 +84,14 @@ The contrast with *asamprajñāta* (without cognition/object) is structural: one
 
 Vyāsa's commentary elaborates four distinct stages:
 
-### 1. Savitarka Samādhi — साविर्तक (With Gross Deliberation)
+### 1. Savitarka Samādhi — सवितर्क (With Gross Deliberation)
 
 - **Object:** gross, physical — a sound, form, or other manifest sensory object
 - **Character:** citta takes the form of the gross object with complete concentration; deliberation (*vitarka*) is the cognitive function that grasps and holds the gross object
 - **Residue of ordinary knowing:** association, naming, memory-coloring still mix with the pure perception
 - **Nirvitarka:** when these associations are removed and the object alone shines without mental overlay, the state becomes *nirvitarka* — savitarka's purer form (YS 1.43)
 
-### 2. Savicāra Samādhi — सावीचार (With Subtle Reflection)
+### 2. Savicāra Samādhi — सविचार (With Subtle Reflection)
 
 - **Object:** subtle — a tanmātrā (subtle element), a guṇa, the sense organs themselves
 - **Character:** citta turns to subtle objects that cannot be perceived by ordinary senses; *vicāra* (reflection, investigation) is the cognitive function applied to subtle objects
