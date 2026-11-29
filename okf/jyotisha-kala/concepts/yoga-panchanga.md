@@ -7,7 +7,7 @@ title: Yoga (pañcāṅga)
 iast: Yoga
 devanagari: योग
 description: 'The 27 luni-solar yogas of the almanac: arcs of 13°20′ measured on the SUM of the longitudes of Sun and Moon, Viṣkambha to Vaidhṛti; NOT the yoga of practice, NOT the darśana, NOT a horoscopic planetary combination.'
-school_scope: 'A fifth referent of one word. The corpus already holds yoga as sādhana discipline (dharma-foundation v0.1) and Yoga as a darśana (yoga-darshana v0.2); horā śāstra separately uses yoga for planetary combinations. The pañcāṅga yoga is none of these: it is a computed arc on the sum of solar and lunar longitudes. Same word, unrelated technical object; kept school-scoped, never merged.'
+school_scope: 'A fourth referent of one word. The corpus already holds yoga as sādhana discipline (dharma-foundation v0.1) and Yoga as a darśana (yoga-darshana v0.2); horā śāstra separately uses yoga for planetary combinations. The pañcāṅga yoga is none of these: it is a computed arc on the sum of solar and lunar longitudes. Same word, unrelated technical object; kept school-scoped, never merged.'
 darshana:
 - Jyotiṣa
 text_source: Sūrya Siddhānta 2.65-66
@@ -35,6 +35,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T19:07:48-05:00
 sources:
   - id: surya-siddhanta
     resource: references/surya-siddhanta.md
