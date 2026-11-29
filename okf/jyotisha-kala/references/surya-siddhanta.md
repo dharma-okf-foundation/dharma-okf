@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: surya-siddhanta
 title: Sūrya Siddhānta
 description: 'The most influential of the classical astronomical treatises: time divisions from truṭi to kalpa, mean and true planetary motions, eclipse computation, and the pañcāṅga quantities this bundle cites most.'
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T19:12:23-05:00
 license: CC BY-SA 4.0
 ---
 

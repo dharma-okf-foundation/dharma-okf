@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: siddhanta-shiromani
 title: Siddhānta Śiromaṇi
 description: 'Bhāskara II’s synthesis of 1150 CE in four parts (Līlāvatī, Bījagaṇita, Grahagaṇita, Golādhyāya): the mature statement of the gaṇita tradition, cited here for time units and precession.'
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T19:11:55-05:00
 license: CC BY-SA 4.0
 ---
 

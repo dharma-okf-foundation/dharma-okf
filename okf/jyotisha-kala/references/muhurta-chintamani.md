@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: muhurta-chintamani
 title: Muhūrta Cintāmaṇi
 description: 'Rāma Daivajña’s manual (c. 1600 CE), the standard treatise of electional astrology: the pañcāṅga limbs, lagna, and graha positions applied to choosing times for named undertakings.'
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T19:10:57-05:00
 license: CC BY-SA 4.0
 ---
 

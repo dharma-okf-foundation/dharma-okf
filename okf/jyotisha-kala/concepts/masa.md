@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: masa
 title: Māsa
 iast: Māsa
@@ -34,6 +34,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T18:22:08-05:00
 sources:
   - id: surya-siddhanta
     resource: references/surya-siddhanta.md

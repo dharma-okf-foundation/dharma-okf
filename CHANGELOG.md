@@ -2,6 +2,42 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-11-28 — `jyotisha-kala` 0.12.2: human-verified, the seventh bundle at Level 3
+
+**The human verifier reviewed all 34 `jyotisha-kala` documents and recorded `verified:` on each. `verified(human:)` moves 171/448 → 205/448; Level 3 moves 6/13 → 7/13.** Released as `bundle/jyotisha-kala/v0.12.2`.
+
+### Before the review
+
+A pre-read check of every file a reader sees found one content error. The bundle called the pañcāṅga *yoga* a "fifth" referent of the word while it names only three earlier senses: sādhana yoga (`dharma-foundation`), the darśana (`yoga-darshana`) and the horoscopic combinations. At the verifier's request it became "fourth" in `concepts/yoga-panchanga.md` and in the bundle-root index. The same text-only commit, `06252b2` (VERSIONING.md change type 1), gave the `ayurveda-consciousness` index its missing anusvāra: *saṃhitā*, *saṃhitās*.
+
+All 26 Devanagari headings were checked against their IAST and found correct.
+
+### The review
+
+Each of the 26 Concepts and 8 References was read in full, using the same blob-bound procedure as the six releases before it. Confirmations ran between 17:20 and 19:35 (−05:00) on 2026-11-28. The review returned no change requests.
+
+The block for `yoga-panchanga.md` had been confirmed on the text before the correction, and it was committed with `06252b2`. A confirmation binds to the text read, so `65502ac` took the block out again. The review page then showed the corrected text as a one-line Was/Now, and the verifier confirmed it and pasted a new block.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The check passed on 34 of 34.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/jyotisha-kala/**` (34) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.12.1 → 0.12.2 |
+| `okf/jyotisha-kala/index.md` | `bundle_version` 0.12.2 and the release mention |
+| `PROFILE.md` | §5 Level 3 row **7 / 13**, from the checker; a paragraph recording the seventh bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `jyotisha-kala`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.12.2; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `jyotisha-kala` ✓ at every level, **L3 7/13**, trust line `verified(human:) 205/448 · required set 205/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other six bundles wait only for their human review.
+
 ## 2026-11-28 — `ayurveda-consciousness` 0.11.2: human-verified, the sixth bundle at Level 3
 
 **The human verifier reviewed all 34 `ayurveda-consciousness` documents and recorded `verified:` on each. `verified(human:)` moves 137/448 → 171/448; Level 3 moves 5/13 → 6/13.** Released as `bundle/ayurveda-consciousness/v0.11.2`.

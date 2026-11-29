@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: nakshatra
 title: Nakṣatra
 iast: Nakṣatra
@@ -36,6 +36,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T18:23:03-05:00
 sources:
   - id: lagadha-vedanga-jyotisha
     resource: references/lagadha-vedanga-jyotisha.md

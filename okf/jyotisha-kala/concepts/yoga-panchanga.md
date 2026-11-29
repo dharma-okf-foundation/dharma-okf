@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: jyotisha-kala
-bundle_version: "0.12.1"
+bundle_version: "0.12.2"
 id: yoga-panchanga
 title: Yoga (pañcāṅga)
 iast: Yoga
@@ -35,6 +35,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-09T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-28T19:35:20-05:00
 sources:
   - id: surya-siddhanta
     resource: references/surya-siddhanta.md
