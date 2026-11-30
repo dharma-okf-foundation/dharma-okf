@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: nyaya-vaisheshika
-bundle_version: "0.9.1"
+bundle_version: "0.9.2"
 id: padarthadharmasamgraha
 title: Padārthadharmasaṃgraha (Praśastapāda)
 description: Praśastapāda's systematic exposition of the Vaiśeṣika categories, so authoritative that its author is called the 'second founder'; the classic source for the twenty-four qualities and the dyad-triad composition.
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-02T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T10:42:26-05:00
 license: CC BY-SA 4.0
 ---
 

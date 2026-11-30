@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: nyaya-vaisheshika
-bundle_version: "0.9.1"
+bundle_version: "0.9.2"
 id: samanya-vishesha
 title: Sāmānya / Viśeṣa
 iast: Sāmānya / Viśeṣa
@@ -35,6 +35,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-02T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T10:31:22-05:00
 sources:
   - id: vaisheshika-sutra
     resource: references/vaisheshika-sutra.md

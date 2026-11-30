@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: nyaya-vaisheshika
-bundle_version: "0.9.1"
+bundle_version: "0.9.2"
 id: vada
 title: Vāda
 iast: Vāda
@@ -35,6 +35,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-02T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T10:35:50-05:00
 sources:
   - id: nyaya-sutra
     resource: references/nyaya-sutra.md

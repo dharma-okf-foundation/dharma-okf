@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: nyaya-vaisheshika
-bundle_version: "0.9.1"
+bundle_version: "0.9.2"
 id: nyayakusumanjali
 title: Nyāyakusumāñjali (Udayana)
 description: Udayana's classic work of rational theism, marshalling inferential arguments for the existence of Īśvara as the intelligent efficient cause of the world; with his Ātmatattvaviveka and Kiraṇāvalī, the high point of classical Nyāya-Vaiśeṣika.
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-02T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T10:41:12-05:00
 license: CC BY-SA 4.0
 ---
 

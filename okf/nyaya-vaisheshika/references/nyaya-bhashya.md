@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: nyaya-vaisheshika
-bundle_version: "0.9.1"
+bundle_version: "0.9.2"
 id: nyaya-bhashya
 title: Nyāya Bhāṣya (Vātsyāyana)
 description: Vātsyāyana's commentary on the Nyāya Sūtra, the earliest surviving Bhāṣya, which fixed the classical readings of perception, inference, testimony, the self, and the theory of error for the whole tradition.
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-02T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T10:40:33-05:00
 license: CC BY-SA 4.0
 ---
 

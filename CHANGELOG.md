@@ -2,6 +2,44 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-11-30 — `nyaya-vaisheshika` 0.9.2: human-verified, the eighth bundle at Level 3
+
+**The human verifier reviewed all 37 `nyaya-vaisheshika` documents and recorded `verified:` on each. `verified(human:)` moves 205/448 → 242/448; Level 3 moves 7/13 → 8/13.** Released as `bundle/nyaya-vaisheshika/v0.9.2`.
+
+### Before the review
+
+A pre-read check of every file a reader sees, including the three index files, ran before the review page was published. With the verifier's approval its findings were corrected in a text-only commit, `e6a7204` (VERSIONING.md change type 1, `viz.html` regenerated):
+- `paratah` for *parataḥ* (the visarga missing) in `pramanya.md`, `nyayamanjari.md`, `concepts/index.md` and `index.md`, seven places;
+- the bundle-root index's Cross-Bundle Warnings 2 (guṇa vs triguṇa) and 5 (the Sāṃkhya tattvas) now name `sankhya-darshana` (v0.13), the source school, published after this bundle;
+- `pramanya.md` gains a cross-bundle note naming svataḥ-prāmāṇya in its source school, `mimamsa-dharma` (v0.10);
+- `references/index.md` is regrouped under Nyāya, Vaiśeṣika, and Late and synthesis, as in the bundle-root index; its old headings did not match their entries.
+
+All 27 Devanagari headings were checked against their IAST and found correct.
+
+### The review
+
+Each of the 27 Concepts and 10 References was read in full against its text at `e6a7204`, using the same blob-bound procedure as the seven releases before it. Confirmations ran between 10:10 and 10:44 (−05:00) on 2026-11-30. The review returned no change requests.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The first check passed on 36 of 37: `tarka.md` held an empty line where its block belonged. The verifier pasted the block, and the recheck passed on 37 of 37.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/nyaya-vaisheshika/**` (37) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.9.1 → 0.9.2 |
+| `okf/nyaya-vaisheshika/index.md` | `bundle_version` 0.9.2 and the release mention |
+| `PROFILE.md` | §5 Level 3 row **8 / 13**, from the checker; a paragraph recording the eighth bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `nyaya-vaisheshika`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.9.2; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `nyaya-vaisheshika` ✓ at every level, **L3 8/13**, trust line `verified(human:) 242/448 · required set 242/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other five bundles wait only for their human review. Outside this bundle, `paratah` without the visarga remains once in `mimamsa-dharma/concepts/svatah-pramanya.md` (already verified) and nine times in `vedanta-epistemology`; they are left for those bundles' own reviews.
+
 ## 2026-11-28 — `jyotisha-kala` 0.12.2: human-verified, the seventh bundle at Level 3
 
 **The human verifier reviewed all 34 `jyotisha-kala` documents and recorded `verified:` on each. `verified(human:)` moves 171/448 → 205/448; Level 3 moves 6/13 → 7/13.** Released as `bundle/jyotisha-kala/v0.12.2`.

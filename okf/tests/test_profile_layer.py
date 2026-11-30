@@ -53,7 +53,7 @@ EXPECTED_TOTALS = {
     "related_relative": 1500,
     "escaping_links": 62,
 }
-EXPECTED_LEVELS = {"0": 13, "1": 13, "2": 13, "2b": 13, "3": 7}
+EXPECTED_LEVELS = {"0": 13, "1": 13, "2": 13, "2b": 13, "3": 8}
 
 # Bundles whose documents carry `verified:`. §3.3 forbids tooling from writing
 # that key, so a bundle enters this set only in the commit that releases the
@@ -81,9 +81,13 @@ EXPECTED_LEVELS = {"0": 13, "1": 13, "2": 13, "2b": 13, "3": 7}
 #                    cdc37b3 / 65502ac (yoga-panchanga re-confirmed
 #                    after the "fourth referent" text fix),
 #                    released as bundle/jyotisha-kala/v0.12.2.
+#   nyaya-vaisheshika — 37 of 37 documents, reviewed 2026-11-30 at
+#                    e6a7204 (after a pre-read text fix),
+#                    released as bundle/nyaya-vaisheshika/v0.9.2.
 VERIFIED_BUNDLES = {"dharmic-ethics", "mimamsa-dharma", "bhakti-marga",
                     "sankhya-darshana", "yoga-darshana",
-                    "ayurveda-consciousness", "jyotisha-kala"}
+                    "ayurveda-consciousness", "jyotisha-kala",
+                    "nyaya-vaisheshika"}
 HUMAN_VERIFIER = "human:sanjay@dharmaokf.foundation"     # PROFILE.md §5
 # 2026-11-26: references 132 -> 138, documents 442 -> 448 (six new Reference
 # documents: five in dharma-foundation, one in sankhya-darshana).
@@ -433,7 +437,7 @@ EXPECTED_BUNDLE_VERSION = {
     "vedanta-epistemology": "0.3.3", "bhakti-marga": "0.4.4",
     "dharmic-ethics": "0.5.4", "upanishadic-core": "0.6.2",
     "cosmology-creation": "0.7.3", "shakta-darshana": "0.8.2",
-    "nyaya-vaisheshika": "0.9.1", "mimamsa-dharma": "0.10.2",
+    "nyaya-vaisheshika": "0.9.2", "mimamsa-dharma": "0.10.2",
     "ayurveda-consciousness": "0.11.2", "jyotisha-kala": "0.12.2",
     "sankhya-darshana": "0.13.5",
 }
