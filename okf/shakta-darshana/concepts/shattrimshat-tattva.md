@@ -14,13 +14,13 @@ school_scope: "Shared inheritance of the Śaiva-Śākta āgamic traditions; this
 text_source: "Tantrāloka (tattva sections); Parāprāveśikā (Kṣemarāja's summary); Sāṃkhya Kārikā (for the inherited 25)"
 tags: [tattva, 36-tattvas, kanchuka, maya-tattva, trika, shakta, samkhya]
 not:
-  - term: "the Samkhya 25 tattvas (same system, higher count)"
+  - term: "the Sāṃkhya 25 tattvas (same system, higher count)"
     why: "The 36 is not the 25 plus trivia. Sāṃkhya's map is dualist: puruṣa (consciousness) and prakṛti (matter) are ultimate and separate, and its 25 tattvas analyze prakṛti's evolution before a passive witness. The Śaiva-Śākta schema REINTERPRETS the 25 as the lower, 'impure' band of a single consciousness's self-manifestation, and adds 11 tattvas ABOVE puruṣa-prakṛti that Sāṃkhya cannot name: the stages by which the one consciousness-power contracts itself into the possibility of a limited knower at all. Same station names in the lower band; different railway."
     instead: "Define the 36-tattva schema as the Śaiva-Śākta map of one consciousness's self-manifestation: 5 pure tattvas (Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā), 7 pure-impure (māyā-tattva plus the five kañcukas, yielding puruṣa), and the 24 aśuddha tattvas inherited and reread from Sāṃkhya."
   - term: "a periodic table of cosmic substances"
     why: "Tattvas are not substances or building blocks; they are principles or stages of manifestation, phases in the logical unfolding from unlimited consciousness to limited experience. The schema reads bottom-up as a liberation map (recognizing each tattva as consciousness) as much as top-down as cosmology."
-  - term: "a literal temporal sequence (first Siva, then Sakti, then...)"
-    why: "The unfolding is logical-ontological, not chronological: all 36 are simultaneously operative in every moment of experience. Reading it as a creation timeline recreates the ex nihilo error the satkaryavada doctrine (cosmology-creation v0.7) already blocks."
+  - term: "a literal temporal sequence (first Śiva, then Śakti, then...)"
+    why: "The unfolding is logical-ontological, not chronological: all 36 are simultaneously operative in every moment of experience. Reading it as a creation timeline recreates the ex nihilo error the satkāryavāda doctrine (sankhya-darshana v0.13) already blocks."
 related:
   - kanchuka.md
   - maya-shakta.md
@@ -48,8 +48,8 @@ license: "CC BY-SA 4.0"
 The 36-tattva schema is the Śaiva-Śākta traditions' complete map of manifestation, and the architecture inside which most of this bundle's metaphysics lives. Its three bands:
 
 1. **Śuddha (pure) tattvas, 1-5:** Śiva, Śakti, Sadāśiva, Īśvara, Śuddhavidyā: the internal articulation of the one consciousness-power before any limitation, phrased as the shifting balance of "I" (aham) and "this" (idam) within the absolute's self-awareness.
-2. **Śuddhāśuddha (pure-impure) tattvas, 6-12:** māyā-tattva (see [maya-shakta.md](maya-shakta.md)) and its five kañcukas (see [kanchuka.md](kanchuka.md)), the contraction-operators that scale unlimited consciousness down to a limited knower; their joint output is puruṣa (13th), the individual conscious subject.
-3. **Aśuddha (impure) tattvas, 13-36:** the Sāṃkhya-inherited 24 from prakṛti through the mahābhūtas (see wiki sankhya-25 and v0.7 trigunas-cosmological for the inherited band), reread as consciousness's own furthest self-articulation rather than as a second, alien reality.
+2. **Śuddhāśuddha (pure-impure) tattvas, 6-12:** māyā-tattva (see [maya-shakta.md](maya-shakta.md)) and its five kañcukas (see [kanchuka.md](kanchuka.md)), the contraction-operators that scale unlimited consciousness down to a limited knower; their joint output is puruṣa (12th), the individual conscious subject.
+3. **Aśuddha (impure) tattvas, 13-36:** the Sāṃkhya-inherited 24 from prakṛti through the mahābhūtas (see sankhya-darshana v0.13 and v0.7 trigunas-cosmological for the inherited band), reread as consciousness's own furthest self-articulation rather than as a second, alien reality.
 
 The schema's philosophical payload sits in band 2: Sāṃkhya begins with an unexplained duality (why is the witness bound to matter at all?); the 36-tattva map answers by deriving both the witness's limitation and matter's apparent otherness from the one consciousness's free self-contraction. That is also why, read upward, the map is soteriology: liberation retraces the contraction (see [pratyabhijna.md](pratyabhijna.md)).
 

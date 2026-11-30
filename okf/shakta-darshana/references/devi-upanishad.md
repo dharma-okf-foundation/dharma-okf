@@ -31,7 +31,7 @@ The Devī Upaniṣad opens with the gods approaching the Great Goddess and askin
 
 ## Use in This Bundle
 
-- [devi.md](../concepts/devi.md): the aham brahmasvarūpiṇī citation, the ultimacy claim in Upaniṣadic form
+- [devi.md](../concepts/devi.md): the ahaṃ brahmasvarūpiṇī citation, the ultimacy claim in Upaniṣadic form
 - [mahadevi.md](../concepts/mahadevi.md): the gods-asking-the-Goddess frame as Mahādevī theology
 - Cross-bundle: bridges upanishadic-core (v0.6) vocabulary and this bundle; consume both bundles' warnings when this text is cited
 

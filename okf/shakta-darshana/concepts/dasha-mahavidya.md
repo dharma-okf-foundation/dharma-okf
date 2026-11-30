@@ -10,7 +10,7 @@ description: "The ten 'Great Wisdoms': a Śākta theological class presenting te
 darshana:
   - Śākta
 school_scope: "The Mahāvidyā group is Tāntric-Śākta, consolidated in late Purāṇic and Tāntric literature; individual Mahāvidyās (especially Kālī and Tripurasundarī) anchor whole lineages (Kālī-kula, Śrī-kula). Documented as a class per the concept-lock; kali.md and tripurasundari.md carry the two lineage-anchoring members."
-text_source: "Devī-Bhāgavata Purāṇa 7.28 (origin narrative); Guhyātiguhya Tantra (list variants)"
+text_source: "Devī-Bhāgavata Purāṇa 7.28 (Mahāvidyā forms emerging from the one Devī in the Durgama battle); Guhyātiguhya Tantra (list variants)"
 reception_note: "Present the fierce and transgressive members (Chinnamastā, Dhūmāvatī, Bagalāmukhī) as intentional theological statements within a system the tradition itself explains, not as exotica. Iconography descriptions stay at the level the sources' own glosses operate."
 tags: [mahavidya, devi, kali, tripurasundari, shakta, tantra]
 not:
@@ -57,6 +57,6 @@ Ten complete renderings of one scene: a photographer shoots the same mountain at
 
 ## Citations
 
-1. Devī-Bhāgavata Purāṇa 7.28 -- the Satī origin narrative of the ten; see [references/devi-bhagavata-purana.md](../references/devi-bhagavata-purana.md)
+1. Devī-Bhāgavata Purāṇa 7.28 -- forms including Kālikā, Tāriṇī, Bhairavī, Bagalā, and Chinnamastā emerge from the one Devī in the battle with Durgama; see [references/devi-bhagavata-purana.md](../references/devi-bhagavata-purana.md)
 2. Guhyātiguhya Tantra and parallels -- list variants; documented plurality
 3. Kinsley, D., Tantric Visions of the Divine Feminine -- standard scholarly treatment of the class (secondary)

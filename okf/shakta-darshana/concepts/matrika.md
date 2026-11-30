@@ -15,11 +15,11 @@ text_source: "Śiva Sūtras 1.4 (jñānādhiṣṭhānaṃ mātṛkā); Tantrāl
 tags: [matrika, phonemes, mantra, shabda, kali, chakra, shakta]
 not:
   - term: "letters of the alphabet (writing symbols)"
-    why: "Mātṛkā names PHONEMES (spoken sound-units) doctrinally deified, not written characters. The claim is metaphysical: reality is language-like, and the fifty-odd Sanskrit phonemes are the elementary self-articulations of consciousness-power (vimarsha finding voice; see prakasha-vimarsha.md). Devanagari glyphs came later and are irrelevant to the doctrine; 'sacred alphabet' as script-worship misses the register entirely."
+    why: "Mātṛkā names PHONEMES (spoken sound-units) doctrinally deified, not written characters. The claim is metaphysical: reality is language-like, and the fifty-odd Sanskrit phonemes are the elementary self-articulations of consciousness-power (vimarśa finding voice; see prakasha-vimarsha.md). Devanagari glyphs came later and are irrelevant to the doctrine; 'sacred alphabet' as script-worship misses the register entirely."
     instead: "Define mātṛkā as the phonemes-as-goddesses doctrine: the sound-units of Sanskrit as the micro-powers of Śakti from which speech, thought, and manifestation are woven."
   - term: "alphabet magic / letter mysticism as exotica"
     why: "The doctrine does systematic work: it explains why mantra functions (see mantra-shastra.md), why the cakra-petals carry phonemes (see chakra-tantra.md), why Kālī wears fifty heads (see kali.md), and how bondage operates (Śiva Sūtras 1.4 makes mātṛkā the GROUND of limited knowledge: the unexamined language running a mind is precisely its bondage). Filing it as numerology-adjacent trivia deletes a load-bearing component of the system."
-  - term: "only the Sapta-Matrika (the seven mother-goddesses)"
+  - term: "only the Sapta-Mātṛkā (the seven mother-goddesses)"
     why: "The Sapta-Mātṛkā (Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Indrāṇī, Cāmuṇḍā) are an iconographic goddess-group sharing the name. Related theology, different referent: an AI answering a phoneme-doctrine question with the seven-goddess list (or vice versa) has failed the disambiguation this entry exists for."
 related:
   - mantra-shastra.md

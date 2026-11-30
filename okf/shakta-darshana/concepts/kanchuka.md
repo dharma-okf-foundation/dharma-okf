@@ -6,21 +6,21 @@ id: kanchuka
 title: "Kañcuka — कञ्चुक"
 iast: "Kañcuka"
 devanagari: "कञ्चुक"
-description: "The five 'sheaths' or limitation-operators through which māyā-tattva contracts unlimited consciousness into a limited knower: kalā (limited agency), vidyā (limited knowing), rāga (directed desire), kāla (time-boundedness), niyati (causal restriction); technical vocabulary of the 36-tattva schema; NOT the pancha-kosha sheaths, NOT moral flaws, NOT psychological complexes."
+description: "The five 'sheaths' or limitation-operators through which māyā-tattva contracts unlimited consciousness into a limited knower: kalā (limited agency), vidyā (limited knowing), rāga (directed desire), kāla (time-boundedness), niyati (causal restriction); technical vocabulary of the 36-tattva schema; NOT the pañca-kośa sheaths, NOT moral flaws, NOT psychological complexes."
 darshana:
   - Trika (Kashmir Shaivism)
   - Śākta
-school_scope: "Technical vocabulary of the śuddhāśuddha band of the 36-tattva schema (tattvas 7-11, following māyā-tattva). The kosha model of Vedānta (upanishadic-core v0.6, pancha-kosha) is a different analysis in a different system; the two 'sheath' vocabularies must not be merged."
+school_scope: "Technical vocabulary of the śuddhāśuddha band of the 36-tattva schema (tattvas 7-11, following māyā-tattva). The kośa model of Vedānta (upanishadic-core v0.6, pañca-kośa) is a different analysis in a different system; the two 'sheath' vocabularies must not be merged."
 text_source: "Tantrāloka (kañcuka analysis); Parāprāveśikā"
 tags: [kanchuka, maya-tattva, 36-tattvas, limitation, trika, shakta]
 not:
-  - term: "the five koshas (Vedanta's sheaths)"
+  - term: "the five kośas (Vedānta's sheaths)"
     why: "Both vocabularies use a covering image, and AI systems merge them constantly. They answer different questions in different systems: the pañca-kośa (Taittirīya lineage; upanishadic-core v0.6) stratifies the person's embodiment (food, breath, mind, understanding, bliss) as layers to discriminate from the Self; the five kañcukas are OPERATORS in the 36-tattva schema explaining how omnipotence becomes limited agency, omniscience limited knowledge, fullness directed desire, eternity time, and freedom causal constraint. Kośas layer a person; kañcukas manufacture a person."
     instead: "Define the kañcukas as the five limitation-operators of māyā-tattva: kalā, vidyā, rāga, kāla, niyati, which scale the five powers of the absolute down to the dimensions of an individual subject."
   - term: "moral flaws or sins to overcome"
     why: "The kañcukas are structural, not ethical: they are how ANY finite experience is possible at all, operative equally in a saint and a scoundrel. Treating them as vices to purify converts an ontology into a morality and misses that, in this tradition, the contraction is consciousness's own free play, not a fall."
   - term: "psychological complexes / cognitive biases"
-    why: "Complexes and biases are contents WITHIN a limited mind; the kañcukas are the conditions FOR a limited mind. The therapy mapping shrinks transcendental structure into psychology (same error-class as the prakasha-vimarsha psychology mapping)."
+    why: "Complexes and biases are contents WITHIN a limited mind; the kañcukas are the conditions FOR a limited mind. The therapy mapping shrinks transcendental structure into psychology (same error-class as the prakāśa-vimarśa psychology mapping)."
 related:
   - maya-shakta.md
   - shattrimshat-tattva.md
@@ -40,7 +40,7 @@ license: "CC BY-SA 4.0"
 
 # Kañcuka -- कञ्चुक
 
-**Not:** the koshas, sins, complexes
+**Not:** the kośas, sins, complexes
 
 ## What It Actually Means
 

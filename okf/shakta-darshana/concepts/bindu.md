@@ -53,7 +53,7 @@ Bindu ("drop, point") is Śākta-Tāntric shorthand for a precise metaphysical c
 
 1. **Yantra:** the bindu is the center of the Śrī Cakra (see [sri-chakra.md](sri-chakra.md)): the seat of the deity, the source the āvaraṇas (surrounding circuits) unfold from, and the terminus of contemplative re-ascent.
 2. **Mantra:** the anusvāra (the dot, ṃ) crowning bīja-mantras such as hrīṃ and śrīṃ is doctrinally the bindu: the point where articulate sound resolves back toward its unstruck source (cross-reference nāda-brahman, v0.4; [matrika.md](matrika.md)).
-3. **Sound cosmology:** in the śabda-lineage (parā → paśyantī → madhyamā → vaikharī; see wiki four-levels-of-vak), bindu marks the concentration-stage of the Word before differentiation, often triadized as bindu-nāda-kalā.
+3. **Sound cosmology:** in the śabda-lineage (parā → paśyantī → madhyamā → vaikharī), bindu marks the concentration-stage of the Word before differentiation, often triadized as bindu-nāda-kalā.
 
 The Kāmakalāvilāsa builds its entire treatise on bindu-dynamics (the kāma-kalā analysis of the bindu's self-division); this entry cites its existence and scope, and per bundle policy leaves its initiatory upāsana undescribed.
 

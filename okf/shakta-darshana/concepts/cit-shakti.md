@@ -10,7 +10,7 @@ description: "Consciousness-power: the doctrine that consciousness (cit) and pow
 darshana:
   - Trika (Kashmir Shaivism)
   - Śākta
-school_scope: "Most systematically developed in the Pratyabhijñā school (Utpaladeva, Kṣemarāja); presupposed across Śākta metaphysics. Vedāntic cit (upanishadic-core v0.6, sat-chit-ananda) is cognate but sits in a different analysis: Advaita reads ultimate consciousness as actionless, Trika reads it as inherently active. Documented, not adjudicated."
+school_scope: "Most systematically developed in the Pratyabhijñā school (Utpaladeva, Kṣemarāja); presupposed across Śākta metaphysics. Vedāntic cit (upanishadic-core v0.6, sat-cit-ānanda) is cognate but sits in a different analysis: Advaita reads ultimate consciousness as actionless, Trika reads it as inherently active. Documented, not adjudicated."
 text_source: "Pratyabhijñāhṛdayam 1 (citiḥ svatantrā viśvasiddhihetuḥ)"
 tags: [cit-shakti, citi, consciousness, trika, shakta, metaphysics]
 not:
@@ -58,4 +58,4 @@ People imagine consciousness as a security camera: perfectly passive recording. 
 
 1. Pratyabhijñāhṛdayam 1 with Kṣemarāja's auto-commentary -- see [references/pratyabhijnahridayam.md](../references/pratyabhijnahridayam.md)
 2. Cross-bundle: sat-chit-ananda.md (upanishadic-core v0.6) -- the Vedāntic cit, cognate but differently analyzed
-3. Cross-bundle: purusha (yoga-darshana v0.2) -- the actionless-witness model this doctrine defines itself against
+3. Cross-bundle: puruṣa (yoga-darshana v0.2) -- the actionless-witness model this doctrine defines itself against

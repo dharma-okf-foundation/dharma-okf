@@ -58,7 +58,7 @@ Kālī is like chemotherapy administered by someone who loves you: from the tumo
 
 ## Citations
 
-1. Devī Māhātmya 7 -- Kālī's emergence and the slaying of Caṇḍa-Muṇḍa and Raktabīja; see [references/devi-mahatmya.md](../references/devi-mahatmya.md)
+1. Devī Māhātmya 7-8 -- Kālī's emergence and the slaying of Caṇḍa-Muṇḍa (ch. 7) and Raktabīja (ch. 8); see [references/devi-mahatmya.md](../references/devi-mahatmya.md)
 2. Karpūrādi Stotra -- Kālī as supreme in the Kālī-kula register
 3. Mahānirvāṇa Tantra -- Kālī theology in the Tāntric frame
 4. Cross-bundle: samhara.md (cosmology-creation v0.7) -- dissolution as withdrawal, not destruction

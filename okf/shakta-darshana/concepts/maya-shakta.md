@@ -10,7 +10,7 @@ description: "Māyā as the sixth tattva of the 36-tattva schema: the real power
 darshana:
   - Trika (Kashmir Shaivism)
   - Śākta
-school_scope: "Māyā-tattva as the sixth tattva is āgamic Śaiva-Śākta vocabulary. This entry is suffixed -shakta and exists to complete the four-way cross-bundle disambiguation: maya (dharma-foundation v0.1, general) / avidya (upanishadic-core v0.6, epistemic) / maya-cosmological, Mahāmāyā (cosmology-creation v0.7) / maya-tattva (this file)."
+school_scope: "Māyā-tattva as the sixth tattva is āgamic Śaiva-Śākta vocabulary. This entry is suffixed -shakta and exists to complete the four-way cross-bundle disambiguation: maya (dharma-foundation v0.1, general) / avidya (vedanta-epistemology v0.3, epistemic) / maya-cosmological, Mahāmāyā (cosmology-creation v0.7) / maya-tattva (this file)."
 text_source: "Tantrāloka (māyā-tattva analysis); Parāprāveśikā"
 tags: [maya, maya-tattva, kanchuka, 36-tattvas, trika, shakta, cross-bundle]
 not:
@@ -56,7 +56,7 @@ The doctrinally loaded point, and the reason this file must never be merged with
 | Bundle | Term | Level |
 |--------|------|-------|
 | dharma-foundation v0.1 | māyā | general vocabulary entry |
-| upanishadic-core v0.6 | avidyā | individual epistemic ignorance (Advaita analysis) |
+| vedanta-epistemology v0.3 | avidyā | individual epistemic ignorance (Advaita analysis) |
 | cosmology-creation v0.7 | māyā-cosmological / Mahāmāyā | cosmological projective power |
 | shakta-darshana v0.8 | māyā-tattva | sixth tattva; differentiation operator with five kañcukas |
 
@@ -67,7 +67,7 @@ Māyā-tattva is a hypervisor: the layer that partitions one machine into many v
 ## Citations
 
 1. Parāprāveśikā; Tantrāloka māyā-tattva analysis -- see [references/tantraloka.md](../references/tantraloka.md)
-2. Cross-bundle: maya.md (v0.1), avidya.md (v0.6), maya-cosmological.md (v0.7) -- the other three corners of the map
+2. Cross-bundle: maya.md (v0.1), avidya.md (v0.3), maya-cosmological.md (v0.7) -- the other three corners of the map
 3. Cross-bundle: vivartavada.md / parinamavada.md (vedanta-epistemology v0.3) -- the real-transformation vs appearance debate; this tradition stands on the parinama-affirming side
 
 ## Error Genealogy

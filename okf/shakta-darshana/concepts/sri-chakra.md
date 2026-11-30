@@ -6,7 +6,7 @@ id: sri-chakra
 title: "Śrī Cakra — श्रीचक्र"
 iast: "Śrī Cakra"
 devanagari: "श्रीचक्र"
-description: "The supreme yantra of the Śrī-Vidyā tradition: nine interlocking triangles (four upward Śiva, five downward Śakti) generating forty-three sub-triangles around a central bindu, enclosed in lotus rings and the bhūpura, read as the complete map of manifestation and re-ascent; worshipped as Tripurasundarī's geometric body; NOT a mandala poster, NOT a prosperity charm, NOT the state emblem 'Sri Yantra' of commerce."
+description: "The supreme yantra of the Śrī-Vidyā tradition: nine interlocking triangles (four upward Śiva, five downward Śakti) generating forty-three sub-triangles around a central bindu, enclosed in lotus rings and the bhūpura, read as the complete map of manifestation and re-ascent; worshipped as Tripurasundarī's geometric body; NOT a mandala poster, NOT a prosperity charm, NOT the commercial 'Sri Yantra'."
 darshana:
   - Śākta (Śrī-kula)
 school_scope: "The Śrī Cakra (also Śrī Yantra) is the central icon of Śrī-Vidyā (see srividya.md). Its nine-circuit (navāvaraṇa) worship is dīkṣā-transmitted; this entry documents structure and doctrine, not the upāsana."
