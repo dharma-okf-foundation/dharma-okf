@@ -87,6 +87,7 @@ The scheme's first thirteen tags were cut at `17fd5da` at the close of the 2026-
 | 2026-11-28 | `bundle/ayurveda-consciousness/v0.11.2` | Human verification of all 34 documents; sixth bundle at Profile Level 3 (`PROFILE.md` §5) |
 | 2026-11-28 | `bundle/jyotisha-kala/v0.12.2` | Human verification of all 34 documents; seventh bundle at Profile Level 3 (`PROFILE.md` §5) |
 | 2026-11-30 | `bundle/nyaya-vaisheshika/v0.9.2` | Human verification of all 37 documents; eighth bundle at Profile Level 3 (`PROFILE.md` §5) |
+| 2026-11-30 | `bundle/cosmology-creation/v0.7.4` | Human verification of all 38 documents; ninth bundle at Profile Level 3 (`PROFILE.md` §5) |
 | 2026-11-28 | `bundle/yoga-darshana/v0.2.3` | Human verification of all 32 documents; fifth bundle at Profile Level 3 (`PROFILE.md` §5) |
 | 2026-11-26 | `bundle/sankhya-darshana/v0.13.5` | Human verification of all 28 documents; fourth bundle at Profile Level 3 (`PROFILE.md` §5) |
 | 2026-11-26 | `bundle/bhakti-marga/v0.4.4` | Human verification of all 24 documents; third bundle at Profile Level 3 (`PROFILE.md` §5) |

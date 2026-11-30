@@ -1,7 +1,7 @@
 ---
 type: Index
 bundle: cosmology-creation
-bundle_version: "0.7.3"
+bundle_version: "0.7.4"
 title: "OKF Bundle: cosmology-creation"
 description: "Vedic and Purāṇic vocabulary of time, cosmos, and manifestation: 26 concept files covering the complete cosmological framework from the Kāla time system through the mechanics of Sṛṣṭi-Sthiti-Saṃhāra-Pralaya, the cosmological agents (Brahmā, Trimūrti, Īśvara, Avatāra), the structures of the cosmos (Virāṭ, Brahmāṇḍa, Sapta-Loka), and the Śākta-Tāntric cosmological principles (Māyā, Śakti, Icchā-Jñāna-Kriyā, Līlā)."
 okf_version: "0.2"
@@ -11,11 +11,11 @@ timestamp: "2026-07-01"
 license: "CC BY-SA 4.0"
 ---
 
-# OKF Bundle: cosmology-creation (v0.7.3)
+# OKF Bundle: cosmology-creation (v0.7.4)
 
 **Theme**: Vedic and Purāṇic vocabulary of time, cosmos, and manifestation
 
-**Release tag**: `bundle/cosmology-creation/v0.7.3`
+**Release tag**: `bundle/cosmology-creation/v0.7.4`
 
 **Concept count**: 26 | **Reference count**: 12
 
@@ -205,4 +205,4 @@ Sapta-Loka (7 upper) + 7 Pātāla (lower) = 14 Lokas total
 
 ---
 
-*Target GitHub path: `okf/cosmology-creation/` | Release: v0.7.3 | Built: 2026-07-01*
+*Target GitHub path: `okf/cosmology-creation/` | Release: v0.7.4 | Built: 2026-07-01*

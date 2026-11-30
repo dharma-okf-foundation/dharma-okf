@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: cosmology-creation
-bundle_version: "0.7.3"
+bundle_version: "0.7.4"
 id: samhara
 title: "Saṃhāra / Laya — संहार / लय"
 iast: "Saṃhāra"
@@ -34,6 +34,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-01T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T17:42:33-05:00
 sources:
   - id: bhagavata-purana
     resource: references/bhagavata-purana.md

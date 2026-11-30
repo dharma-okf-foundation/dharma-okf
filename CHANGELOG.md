@@ -2,6 +2,44 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-11-30 — `cosmology-creation` 0.7.4: human-verified, the ninth bundle at Level 3
+
+**The human verifier reviewed all 38 `cosmology-creation` documents and recorded `verified:` on each. `verified(human:)` moves 242/448 → 280/448; Level 3 moves 8/13 → 9/13.** Released as `bundle/cosmology-creation/v0.7.4`.
+
+### Before the review
+
+A pre-read check of every file a reader sees, including the three index files, ran before the review page was published. With the verifier's approval its findings were corrected in a text-only commit, `34c6a30` (VERSIONING.md change type 1):
+- twelve cross-references named the wrong version of another bundle: `yoga-darshana` is v0.2, `upanishadic-core` v0.6, `bhakti-marga` v0.4 (in `trigunas-cosmological.md`, `maya-cosmological.md`, `lila-cosmological.md`, `concepts/index.md` and `index.md`);
+- the root index's key-number row for the Brahmā-year now reads 360 days and nights (720 Kalpas), as in the concept text;
+- *Chaturdaśa* for *Caturdaśa* in `sapta-loka.md` and `concepts/index.md`, six places;
+- the twelve reference descriptions, their index lines and three `reception_note` fields are now in IAST;
+- Cross-Bundle Warning 3 names the source school of the tattva ladder, `sankhya-darshana` (v0.13);
+- a fifth deduplication note, Śakti at two levels (`shakta-darshana` v0.8 and this bundle), was added to the root index.
+
+### The review
+
+Each of the 26 Concepts and 12 References was read in full against its text at `34c6a30`, using the same blob-bound procedure as the eight releases before it. Confirmations ran between 12:10 and 17:54 (−05:00) on 2026-11-30. The review returned no change requests.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The first check passed on 37 of 38: in `sthiti.md` the block had been pasted after `timestamp:` rather than after `okf_profile:`. The verifier moved it; the move also took the neighbouring `okf_version: "0.2"` line, which tooling put back unchanged in its place. The recheck passed on 38 of 38.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/cosmology-creation/**` (38) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.7.3 → 0.7.4 |
+| `okf/cosmology-creation/index.md` | `bundle_version` 0.7.4; the heading, release-tag line and footer name v0.7.4 |
+| `PROFILE.md` | §5 Level 3 row **9 / 13**, from the checker; a paragraph recording the ninth bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `cosmology-creation`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.7.4; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `cosmology-creation` ✓ at every level, **L3 9/13**, trust line `verified(human:) 280/448 · required set 280/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other four bundles (`dharma-foundation`, `vedanta-epistemology`, `upanishadic-core`, `shakta-darshana`) wait only for their human review.
+
 ## 2026-11-30 — `nyaya-vaisheshika` 0.9.2: human-verified, the eighth bundle at Level 3
 
 **The human verifier reviewed all 37 `nyaya-vaisheshika` documents and recorded `verified:` on each. `verified(human:)` moves 205/448 → 242/448; Level 3 moves 7/13 → 8/13.** Released as `bundle/nyaya-vaisheshika/v0.9.2`.

@@ -1,7 +1,7 @@
 ---
 type: Reference
 bundle: cosmology-creation
-bundle_version: "0.7.3"
+bundle_version: "0.7.4"
 id: matsya-purana
 title: "Matsya Purāṇa"
 description: "Mahā-purāṇa of the fish avatāra; the flood narrative and kalpa-manvantara reckonings."
@@ -18,6 +18,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-01T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-11-30T17:51:21-05:00
 license: "CC BY-SA 4.0"
 ---
 
