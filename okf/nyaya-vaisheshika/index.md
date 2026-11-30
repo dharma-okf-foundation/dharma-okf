@@ -41,7 +41,7 @@ Several terms in Tier 2 (**pramāṇa, pratyakṣa, anumāna, upamāna, śabda, 
 | [pratyakṣa](concepts/pratyaksha.md) | direct-realist perception, not sense-data |
 | [upamāna](concepts/upamana.md) | comparison as an irreducible pramāṇa, not rhetorical analogy |
 | [śabda](concepts/shabda.md) | testimony from a reliable speaker, not inerrant scripture |
-| [pramā / prāmāṇya](concepts/pramanya.md) | extrinsic (paratah) validity, not self-certifying intuition |
+| [pramā / prāmāṇya](concepts/pramanya.md) | extrinsic (parataḥ) validity, not self-certifying intuition |
 
 ## Tier 3 -- Debate and Reasoned Inquiry (HIGH)
 | Concept | One-line |
@@ -73,10 +73,10 @@ Several terms in Tier 2 (**pramāṇa, pratyakṣa, anumāna, upamāna, śabda, 
 
 ## Cross-Bundle Warnings
 1. **anumāna / pramāṇa / pratyakṣa / upamāna / śabda** vs **vedanta-epistemology v0.3**: same terms, Advaita vs Nyāya; school-scoped and reciprocally linked (see The v0.3 Boundary above).
-2. **guṇa** (Vaiśeṣika quality, ~24) vs **triguṇa** (sattva-rajas-tamas) in dharma-foundation v0.1, yoga-darshana v0.2, cosmology-creation v0.7: **unrelated schemes sharing one word. Never merge.**
+2. **guṇa** (Vaiśeṣika quality, ~24) vs **triguṇa** (sattva-rajas-tamas) in dharma-foundation v0.1, yoga-darshana v0.2, cosmology-creation v0.7, and its doctrinal source in sankhya-darshana v0.13: **unrelated schemes sharing one word. Never merge.**
 3. **ātman** (Nyāya-Vaiśeṣika plural self-substance, consciousness adventitious) vs the single essentially-conscious **Ātman** of upanishadic-core v0.6 and dharma-foundation v0.1: **opposite doctrines.**
 4. **anyathā-khyāti** (realist error) vs **adhyāsa / anirvacanīya-khyāti** in vedanta-epistemology v0.3 and upanishadic-core v0.6: rival theories of error.
-5. **saptapadārtha** (realist pluralism of categories) vs the **Sāṃkhya 25 tattvas** (evolute-emanation) in yoga-darshana v0.2 and cosmology-creation v0.7.
+5. **saptapadārtha** (realist pluralism of categories) vs the **Sāṃkhya 25 tattvas** (evolute-emanation) in yoga-darshana v0.2 and cosmology-creation v0.7, and in their source school, sankhya-darshana v0.13.
 6. **īśvara** (inferred efficient cause) vs the **Yoga Īśvara** (special puruṣa, yoga-darshana v0.2) and **cosmological Īśvara** (cosmology-creation v0.7).
 7. **paramāṇu** (ontological building-block) vs cosmic manifestation and dissolution in **cosmology-creation v0.7**.
 8. **karma** (Vaiśeṣika motion, one of five kinds of physical movement) vs **karma the moral law** of action-and-consequence across lives in dharma-foundation v0.1 (and pan-dharmic usage): **the same word for two unrelated things.** Vaiśeṣika files moral desert under **adṛṣṭa** (an unseen quality of the self), never under the motion-category karma. Never merge.
