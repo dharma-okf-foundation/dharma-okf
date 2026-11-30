@@ -123,7 +123,7 @@ Read this before consuming any concept file.
 
 ## Cross-Bundle Warnings
 
-**Four critical deduplication notes for users of multiple OKF bundles:**
+**Five critical deduplication notes for users of multiple OKF bundles:**
 
 ### 1. Brahmā ≠ Brahman (upanishadic-core v0.6 and cosmology-creation v0.7)
 
@@ -131,15 +131,19 @@ This is the single most critical conflation in all OKF. Brahmā (ब्रह्
 
 ### 2. Māyā at Two Levels (upanishadic-core v0.6 and cosmology-creation v0.7)
 
-Mahāmāyā (cosmological Māyā) operates at the level of Brahman's own creative power and generates the cosmic Sṛṣṭi -- this is v0.7 territory (maya-cosmological.md). Avidyā (individual ignorance / individual Māyā) operates at the level of the jīva and generates individual bondage -- this is v0.5 territory (upanishadic-core). The two are structurally related (Mahāmāyā creates the conditions within which avidyā operates) but ontologically distinct: Mahāmāyā is projective (Brahman projects the cosmos); avidyā is obscuring (the jīva fails to see Brahman).
+Mahāmāyā (cosmological Māyā) operates at the level of Brahman's own creative power and generates the cosmic Sṛṣṭi -- this is v0.7 territory (maya-cosmological.md). Avidyā (individual ignorance / individual Māyā) operates at the level of the jīva and generates individual bondage -- this is v0.6 territory (upanishadic-core). The two are structurally related (Mahāmāyā creates the conditions within which avidyā operates) but ontologically distinct: Mahāmāyā is projective (Brahman projects the cosmos); avidyā is obscuring (the jīva fails to see Brahman).
 
 ### 3. Triguṇas at Two Levels (yoga-darshana v0.2 and cosmology-creation v0.7)
 
-The Triguṇa doctrine originates in Sāṃkhya and functions at two levels of analysis. yoga-darshana v0.2 treats the Guṇas in their epistemological and psychological dimension: how Guṇa-dominance affects consciousness, how yoga practice shifts Guṇa balance, how Sattva supports meditation. cosmology-creation v0.7 (trigunas-cosmological.md) treats the Guṇas in their cosmological dimension: how they constitute Avyakta, how their disturbance initiates Sṛṣṭi, how they map to the Trimūrti (BhP 1.2.23) and the Yuga cycle. These are the same concept at different levels of analysis.
+The Triguṇa doctrine originates in Sāṃkhya (treated at its source in sankhya-darshana v0.13) and functions at two levels of analysis. yoga-darshana v0.2 treats the Guṇas in their epistemological and psychological dimension: how Guṇa-dominance affects consciousness, how yoga practice shifts Guṇa balance, how Sattva supports meditation. cosmology-creation v0.7 (trigunas-cosmological.md) treats the Guṇas in their cosmological dimension: how they constitute Avyakta, how their disturbance initiates Sṛṣṭi, how they map to the Trimūrti (BhP 1.2.23) and the Yuga cycle. These are the same concept at different levels of analysis.
 
 ### 4. Līlā at Two Levels (bhakti-marga v0.4 and cosmology-creation v0.7)
 
 The cosmological Līlā ([lila-cosmological.md](concepts/lila-cosmological.md)) addresses the metaphysical question: why does Brahman create at all? Answer: as the free, spontaneous, self-sufficient expression of infinite ānanda (Brahma Sūtra 2.1.33). The relational Līlā in bhakti-marga v0.4 addresses the theological-devotional question: what is the nature of Kṛṣṇa's intimate play with devotees in Vṛndāvana? The Vṛndāvana Līlā is one specific (and highly elaborated) expression of the cosmological principle. v0.7 is the philosophical ground; v0.4 is the theological flowering.
+
+### 5. Śakti at Two Levels (shakta-darshana v0.8 and cosmology-creation v0.7)
+
+The cosmological Śakti ([shakti-cosmological.md](concepts/shakti-cosmological.md)) is the power by which the unchanging absolute manifests as the cosmos; its three modes are treated in [iccha-jnana-kriya-shakti.md](concepts/iccha-jnana-kriya-shakti.md). shakta-darshana v0.8 treats Śakti as the Śākta traditions' central metaphysical category: not a power the divine has but what the divine is, worshipped as Devī. Its thirty-six-tattva scheme extends the Sāṃkhya twenty-five tattvas used in this bundle's Sṛṣṭi sequence. v0.7 is the cosmological substrate; v0.8 is the darśana treatment.
 
 ---
 
@@ -195,7 +199,7 @@ Sapta-Loka (7 upper) + 7 Pātāla (lower) = 14 Lokas total
 | Mahāyuga | 4,320,000 human years | All 4 Yugas; includes twilights |
 | Manvantara | ~306,720,000 human years | 71 Mahāyugas + junction periods |
 | Kalpa (Day of Brahmā) | ~4,320,000,000 human years | 1000 Mahāyugas = 14 Manvantaras |
-| Brahmā's Year | ~3,110,400,000,000 human years | 360 Kalpas |
+| Brahmā's Year | ~3,110,400,000,000 human years | 360 days and nights (720 Kalpas) |
 | Brahmā's Lifespan | ~311,040,000,000,000 human years | 100 Brahmā-years; ends in Mahā-Pralaya |
 | Current position | Kali Yuga, 28th Mahāyuga, 7th Manvantara (Vaivasvata), Śvetavarāha Kalpa | |
 

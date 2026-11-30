@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: matsya-purana
 title: "Matsya Purāṇa"
-description: "Maha-purana of the fish avatara; the flood narrative and kalpa-manvantara reckonings."
+description: "Mahā-purāṇa of the fish avatāra; the flood narrative and kalpa-manvantara reckonings."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Matsya Purāṇa"
 devanagari: "मत्स्य पुराण"

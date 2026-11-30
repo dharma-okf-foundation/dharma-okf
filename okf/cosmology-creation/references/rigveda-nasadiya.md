@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: rigveda-nasadiya
 title: "Nāsadīya Sūkta -- Ṛg Veda 10.129"
-description: "Rig Veda 10.129; the creation hymn that ends in cosmological agnosticism."
+description: "Ṛg Veda 10.129; the creation hymn that ends in cosmological agnosticism."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Nāsadīya Sūkta"
 devanagari: "नासदीय सूक्त"

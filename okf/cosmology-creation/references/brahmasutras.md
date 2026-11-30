@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: brahmasutras
 title: "Brahma Sūtras (Vedānta Sūtras)"
-description: "Badarayana's aphoristic systematization of Upanishadic teaching; the root text of Vedanta."
+description: "Bādarāyaṇa's aphoristic systematization of Upaniṣadic teaching; the root text of Vedānta."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Brahma Sūtras"
 devanagari: "ब्रह्मसूत्र"

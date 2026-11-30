@@ -6,7 +6,7 @@ id: trigunas-cosmological
 title: "Triguṇas (Cosmological) — त्रिगुण"
 iast: "Triguṇa"
 devanagari: "त्रिगुण"
-description: "The three fundamental strands (guṇas: Sattva / Rajas / Tamas) of Prakṛti treated in their cosmological dimension: as the constitutive qualities of manifest existence from Avyakta through all 23 tattvas; as the principle by which the Trimūrti's three cosmic functions are distributed; as the organizing force of the Yuga cycle (Satya-Yuga being Sattva-dominant, Kali-Yuga being Tamas-increasing); v0.7 treats the cosmological dimension; the yoga-darshana bundle (v0.4) treats the epistemological/psychological dimension."
+description: "The three fundamental strands (guṇas: Sattva / Rajas / Tamas) of Prakṛti treated in their cosmological dimension: as the constitutive qualities of manifest existence from Avyakta through all 23 tattvas; as the principle by which the Trimūrti's three cosmic functions are distributed; as the organizing force of the Yuga cycle (Satya-Yuga being Sattva-dominant, Kali-Yuga being Tamas-increasing); v0.7 treats the cosmological dimension; the yoga-darshana bundle (v0.2) treats the epistemological/psychological dimension."
 darshana:
   - Sāṃkhya
   - Purāṇic
@@ -20,8 +20,8 @@ not:
   - term: "good (Sattva) / active (Rajas) / evil (Tamas)"
     why: "The Guṇas are not a moral hierarchy. Tamas is not evil; it is the quality of inertia, stability, and rest -- necessary for any manifest structure to hold form. Rajas is not morally neutral; in excess it causes craving and agitation. Even Sattva can be a bondage if attachment to clarity and peace prevents liberation. BG 14.6: 'Sattva binds through attachment to happiness and knowledge.' All three bind; liberation requires transcending all three (Triguṇātīta)."
     instead: "Translate as 'clarity-principle' (Sattva), 'activity-principle' (Rajas), 'inertia-principle' (Tamas); avoid good/evil framing."
-  - term: "the same concept as the yoga-darshana v0.4 treatment"
-    why: "Cross-bundle warning: yoga-darshana v0.4 treats the Guṇas primarily in their epistemological and psychological dimension (how they affect consciousness, how yoga practice shifts Guṇa dominance, how Sattva supports meditation). v0.7 treats them in their cosmological dimension (how they constitute Avyakta, how their imbalance initiates Sṛṣṭi, how they map to the Trimūrti and the Yuga cycle). Both treatments are valid; they are the same concept at different levels of analysis."
+  - term: "the same concept as the yoga-darshana v0.2 treatment"
+    why: "Cross-bundle warning: yoga-darshana v0.2 treats the Guṇas primarily in their epistemological and psychological dimension (how they affect consciousness, how yoga practice shifts Guṇa dominance, how Sattva supports meditation). v0.7 treats them in their cosmological dimension (how they constitute Avyakta, how their imbalance initiates Sṛṣṭi, how they map to the Trimūrti and the Yuga cycle). Both treatments are valid; they are the same concept at different levels of analysis."
 related:
   - avyakta.md
   - srishti.md

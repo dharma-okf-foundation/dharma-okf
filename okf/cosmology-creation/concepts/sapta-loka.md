@@ -3,10 +3,10 @@ type: Concept
 bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: sapta-loka
-title: "Sapta-Loka / Chaturdaśa-Loka — सप्त-लोक / चतुर्दश-लोक"
+title: "Sapta-Loka / Caturdaśa-Loka — सप्त-लोक / चतुर्दश-लोक"
 iast: "Sapta-Loka"
 devanagari: "सप्त-लोक"
-description: "The seven upper realms (or the full fourteen-realm system of Chaturdaśa-Loka) constituting the Purāṇic cosmological map of the Brahmāṇḍa; NOT a literal physical geography but a map of states of existence organized by consciousness-quality, dharmic state, and karmic position; Bhūr (earth) is the third realm, not the lowest -- the seven lower realms (Pātāla) exist below it."
+description: "The seven upper realms (or the full fourteen-realm system of Caturdaśa-Loka) constituting the Purāṇic cosmological map of the Brahmāṇḍa; NOT a literal physical geography but a map of states of existence organized by consciousness-quality, dharmic state, and karmic position; Bhūr (earth) is the third realm, not the lowest -- the seven lower realms (Pātāla) exist below it."
 darshana:
   - Purāṇic
   - Vedānta
@@ -45,13 +45,13 @@ sources:
 license: "CC BY-SA 4.0"
 ---
 
-# Sapta-Loka / Chaturdaśa-Loka -- सप्त-लोक / चतुर्दश-लोक
+# Sapta-Loka / Caturdaśa-Loka -- सप्त-लोक / चतुर्दश-लोक
 
 **Not:** seven physical planets, heaven and hell, Bhūrloka as the lowest realm
 
 ## The Fourteen Lokas
 
-The complete Purāṇic cosmological map (Chaturdaśa-Loka = 14 Lokas) is organized vertically within the Brahmāṇḍa:
+The complete Purāṇic cosmological map (Caturdaśa-Loka = 14 Lokas) is organized vertically within the Brahmāṇḍa:
 
 ### Seven Upper Realms (Ūrdhvaloka / Sapta-Loka)
 

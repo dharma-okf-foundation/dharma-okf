@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: bhagavata-purana
 title: "Bhāgavata Purāṇa"
-description: "Vaishnava maha-purana; Krishna's life and the dashavatara frame, a primary source for lila and creation accounts."
+description: "Vaiṣṇava mahā-purāṇa; Kṛṣṇa's life and the daśāvatāra frame, a primary source for līlā and creation accounts."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Bhāgavata Purāṇa"
 devanagari: "भागवत पुराण"

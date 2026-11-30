@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: markandeya-purana
 title: "Mārkaṇḍeya Purāṇa"
-description: "Early maha-purana; frame narratives, cosmology, and the Devi-Mahatmya within it."
+description: "Early mahā-purāṇa; frame narratives, cosmology, and the Devī Māhātmya within it."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Mārkaṇḍeya Purāṇa"
 devanagari: "मार्कण्डेय पुराण"

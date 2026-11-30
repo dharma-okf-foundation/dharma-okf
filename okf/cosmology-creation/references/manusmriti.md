@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: manusmriti
 title: "Manu-Smṛti"
-description: "The dharmashastra of Manu; its cosmogony chapter grounds the time-cycle and creation vocabulary."
+description: "The dharmaśāstra of Manu; its cosmogony chapter grounds the time-cycle and creation vocabulary."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Manu-Smṛti"
 devanagari: "मनुस्मृति"

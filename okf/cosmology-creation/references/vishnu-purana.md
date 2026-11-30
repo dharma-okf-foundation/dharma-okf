@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: vishnu-purana
 title: "Viṣṇu Purāṇa"
-description: "Maha-purana central to Vaishnava cosmology; standard source for kalpa structure and srshti-sthiti-samhara."
+description: "Mahā-purāṇa central to Vaiṣṇava cosmology; standard source for kalpa structure and sṛṣṭi-sthiti-saṃhāra."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Viṣṇu Purāṇa"
 devanagari: "विष्णु पुराण"

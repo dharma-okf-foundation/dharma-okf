@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: devi-mahatmya
 title: "Devī Māhātmya (Durgā Saptaśatī)"
-description: "Markandeya Purana chapters 81-93; the Goddess as ultimate power, root text of Shakta theology."
+description: "Mārkaṇḍeya Purāṇa chapters 81-93; the Goddess as ultimate power, root text of Śākta theology."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Devī Māhātmya"
 devanagari: "देवी माहात्म्य"

@@ -4,7 +4,7 @@ bundle: cosmology-creation
 bundle_version: "0.7.3"
 id: samkhya-karika
 title: "Sāṃkhya Kārikā"
-description: "Ishvarakrishna's root text of classical Samkhya; source of the tattva scaffolding the Puranas inherit."
+description: "Īśvarakṛṣṇa's root text of classical Sāṃkhya; source of the tattva scaffolding the Purāṇas inherit."
 timestamp: "2026-07-01T00:00:00Z"
 iast: "Sāṃkhya Kārikā"
 devanagari: "सांख्य कारिका"

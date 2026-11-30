@@ -6,8 +6,8 @@ id: maya-cosmological
 title: "Māyā (Cosmological) — माया"
 iast: "Māyā"
 devanagari: "माया"
-description: "The cosmic creative power of Brahman by which the unmanifest absolute appears as the differentiated manifest cosmos; Mahāmāyā operating at the level of Brahman's own nature; distinct from Māyā as individual veil (avidyā), which operates at the level of the individual jīva's ignorance; v0.7 treats the cosmological Māyā (Mahāmāyā); upanishadic-core v0.5 treats the individual Māyā/avidyā dimension."
-reception_note: "Present Mahamaya as the generative cosmological power this bundle documents (one of the corpus's four distinct maya-level treatments), not as 'the world is an illusion'; that flattening is the documented Schopenhauer chain (G8) addressed in the not: field and Error Genealogy."
+description: "The cosmic creative power of Brahman by which the unmanifest absolute appears as the differentiated manifest cosmos; Mahāmāyā operating at the level of Brahman's own nature; distinct from Māyā as individual veil (avidyā), which operates at the level of the individual jīva's ignorance; v0.7 treats the cosmological Māyā (Mahāmāyā); upanishadic-core v0.6 treats the individual Māyā/avidyā dimension."
+reception_note: "Present Mahāmāyā as the generative cosmological power this bundle documents (one of the corpus's four distinct māyā-level treatments), not as 'the world is an illusion'; that flattening is the documented Schopenhauer chain (G8) addressed in the not: field and Error Genealogy."
 darshana:
   - Advaita Vedānta
   - Śākta
@@ -20,7 +20,7 @@ not:
     why: "Māyā is standardly translated as 'illusion' in popular discourse, implying the manifest world is unreal or nonexistent. This is incorrect at two levels: (1) In Advaita Vedānta, Māyā's status is anirvacanīya ('indescribable / neither real nor unreal') -- the world is not unreal (asat) but also not absolutely real (sat) in the same sense Brahman is. It has empirical reality (vyāvahārika sattā). (2) In Śākta tradition, Māyā = the Goddess herself = the ultimate creative reality. In neither framework is the world simply 'unreal.'"
     instead: "Translate as 'cosmic creative power' or 'the principle that makes the unmanifest appear as the manifest'; note the distinction from simple 'illusion.'"
   - term: "the same as individual avidyā (ignorance)"
-    why: "Cross-bundle warning (upanishadic-core v0.5). Mahāmāyā operates at the level of Brahman's power and generates the cosmic Sṛṣṭi. Avidyā (individual ignorance) operates at the level of the jīva and generates the individual's experience of bondage. Mahāmāyā is Brahman's power; avidyā is the jīva's limitation. Conflating them inverts the direction: Mahāmāyā is projective (Brahman projects the cosmos); avidyā is obscuring (the jīva fails to see Brahman). They are not the same operation at different scales."
+    why: "Cross-bundle warning (upanishadic-core v0.6). Mahāmāyā operates at the level of Brahman's power and generates the cosmic Sṛṣṭi. Avidyā (individual ignorance) operates at the level of the jīva and generates the individual's experience of bondage. Mahāmāyā is Brahman's power; avidyā is the jīva's limitation. Conflating them inverts the direction: Mahāmāyā is projective (Brahman projects the cosmos); avidyā is obscuring (the jīva fails to see Brahman). They are not the same operation at different scales."
   - term: "deception / deliberate deception by God"
     why: "Māyā is not God deceiving creation. In Advaita, Māyā is Brahman's own beginningless power that generates the appearance of multiplicity; it does not imply ill intent. In Śākta cosmology, Māyā = the Goddess = the supreme creative reality -- she is not deceiving but manifesting. The 'deception' framing imports a moral category (intentional deception) into an ontological framework (the structure of appearance and reality)."
 related:
@@ -60,7 +60,7 @@ The most important disambiguation in the entire Māyā complex:
 
 **Mahāmāyā (Cosmological Māyā)**: Brahman's own creative power operating at the cosmic level; the principle by which the non-dual absolute appears as the differentiated cosmos; operates before any individual jīva exists; source of the entire Sṛṣṭi process. This is v0.7's subject.
 
-**Avidyā / Individual Māyā**: The individual jīva's beginningless ignorance that prevents recognition of its identity with Brahman; operates at the individual level; the cause of saṃsāra for each jīva. This is v0.5 (upanishadic-core) territory.
+**Avidyā / Individual Māyā**: The individual jīva's beginningless ignorance that prevents recognition of its identity with Brahman; operates at the individual level; the cause of saṃsāra for each jīva. This is v0.6 (upanishadic-core) territory.
 
 The relationship: Mahāmāyā creates the conditions within which individual avidyā operates. But Mahāmāyā does not reduce to many individual avidyās, nor does individual avidyā cause the cosmic Sṛṣṭi. They are structurally related but ontologically distinct levels of the same principle.
 

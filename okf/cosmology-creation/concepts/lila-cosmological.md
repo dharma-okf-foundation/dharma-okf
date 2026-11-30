@@ -6,7 +6,7 @@ id: lila-cosmological
 title: "Līlā (Cosmological) — लीला"
 iast: "Līlā"
 devanagari: "लीला"
-description: "The cosmic play or sport: at the cosmological level, Līlā is the answer to the question 'why does Brahman create at all?' -- the cosmos arises not from necessity, compulsion, deficiency, or purpose external to Brahman, but as the free, spontaneous, joyful self-expression of infinite consciousness; at this level Līlā grounds all of existence as intrinsically purposeless yet intrinsically meaningful; the relational and devotional dimension of Līlā (Kṛṣṇa's Vṛndāvana play) is treated in bhakti-marga v0.5."
+description: "The cosmic play or sport: at the cosmological level, Līlā is the answer to the question 'why does Brahman create at all?' -- the cosmos arises not from necessity, compulsion, deficiency, or purpose external to Brahman, but as the free, spontaneous, joyful self-expression of infinite consciousness; at this level Līlā grounds all of existence as intrinsically purposeless yet intrinsically meaningful; the relational and devotional dimension of Līlā (Kṛṣṇa's Vṛndāvana play) is treated in bhakti-marga v0.4."
 darshana:
   - Vedānta
   - Vaiṣṇava
@@ -22,7 +22,7 @@ not:
   - term: "implying the world's suffering doesn't matter"
     why: "Calling the cosmos Brahman's Līlā does not mean suffering within the cosmos is inconsequential or that the individual jīva's experience is invalidated. The Bhāgavata resolves this at two levels simultaneously: at the empirical (vyāvahārika) level, suffering is real and dharmic response to it is required; at the absolute (pāramārthika) level, Brahman's infinite ānanda underlies all of it. Recognizing the cosmic Līlā is a liberation from suffering's absolute grip, not a reason to ignore it. Śaṅkarācārya's commentary on BS 2.1.33 is explicit that the Līlā doctrine does not license indifference to suffering."
   - term: "the same as the bhakti-marga relational Līlā (Kṛṣṇa's Vṛndāvana play)"
-    why: "Cross-bundle warning (bhakti-marga v0.5). The cosmological Līlā asks: why does Brahman create the cosmos at all? The relational Līlā of bhakti-marga asks: what is the nature of Kṛṣṇa's intimate relationship with his devotees in Vṛndāvana? The first is metaphysics; the second is theology of devotional relationship. The Vṛndāvana Līlā is one specific expression of the cosmological principle, but the cosmological principle cannot be reduced to the devotional expression. v0.7 treats the philosophical ground; v0.5 treats the theological fruit."
+    why: "Cross-bundle warning (bhakti-marga v0.4). The cosmological Līlā asks: why does Brahman create the cosmos at all? The relational Līlā of bhakti-marga asks: what is the nature of Kṛṣṇa's intimate relationship with his devotees in Vṛndāvana? The first is metaphysics; the second is theology of devotional relationship. The Vṛndāvana Līlā is one specific expression of the cosmological principle, but the cosmological principle cannot be reduced to the devotional expression. v0.7 treats the philosophical ground; v0.5 treats the theological fruit."
 related:
   - srishti.md
   - brahma-the-creator.md
