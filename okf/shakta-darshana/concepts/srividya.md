@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: shakta-darshana
-bundle_version: "0.8.2"
+bundle_version: "0.8.3"
 id: srividya
 title: "Śrī-Vidyā — श्रीविद्या"
 iast: "Śrī-Vidyā"
@@ -35,6 +35,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-01T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-01T12:28:00-05:00
 sources:
   - id: tripura-rahasya
     resource: references/tripura-rahasya.md

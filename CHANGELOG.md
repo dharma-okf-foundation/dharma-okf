@@ -2,6 +2,44 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-12-01 — `shakta-darshana` 0.8.3: human-verified, the tenth bundle at Level 3
+
+**The human verifier reviewed all 38 `shakta-darshana` documents and recorded `verified:` on each. `verified(human:)` moves 280/448 → 318/448; Level 3 moves 9/13 → 10/13.** Released as `bundle/shakta-darshana/v0.8.3`.
+
+### Before the review
+
+A pre-read check of every file a reader sees, including the three index files, ran before the review page was published. With the verifier's approval its findings were corrected in a text-only commit, `e68cf81` (VERSIONING.md change type 1):
+- `concepts/index.md` is now grouped in the five tiers of the root index, and its lines are rebuilt from each file's own `description:`, which restores five lost opening quotation marks;
+- `shattrimshat-tattva.md`: *puruṣa* is the 12th tattva, not the 13th;
+- *satkāryavāda* is cited to `sankhya-darshana` v0.13 and *avidyā* to `vedanta-epistemology` v0.3 (in `shattrimshat-tattva.md`, `maya-shakta.md` and the root index's Cross-Bundle Warning 1); two pointers to wiki pages outside the repository were removed or redirected to `sankhya-darshana`;
+- Devī-Bhāgavata Purāṇa 7.28 is described as the Durgama battle, in which Kālikā, Tāriṇī, Bhairavī, Bagalā and Chinnamastā emerge from the one Devī (`dasha-mahavidya.md`, `devi-bhagavata-purana.md`); Raktabīja is cited to Devī Māhātmya chapter 8 (`kali.md`, `devi-mahatmya.md`);
+- diacritics restored (*pañca-kośa*, *prakāśa-vimarśa*, *Sapta-Mātṛkā*, *Sāṃkhya*, *sat-cit-ānanda*, *ahaṃ* and others);
+- Cross-Bundle Warning 6 names the source school of the 25 tattvas, `sankhya-darshana` (v0.13).
+
+### The review
+
+Each of the 26 Concepts and 12 References was read in full against its text at `e68cf81`, using the same blob-bound procedure as the nine releases before it. Confirmations ran from 19:52 on 2026-11-30 to 12:34 on 2026-12-01 (−05:00). The review returned no change requests.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The check passed on 38 of 38 at the first run.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/shakta-darshana/**` (38) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.8.2 → 0.8.3 |
+| `okf/shakta-darshana/index.md` | `bundle_version` 0.8.3 |
+| `PROFILE.md` | §5 Level 3 row **10 / 13**, from the checker; a paragraph recording the tenth bundle closed |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `shakta-darshana`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.8.3; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `shakta-darshana` ✓ at every level, **L3 10/13**, trust line `verified(human:) 318/448 · required set 318/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other three bundles (`dharma-foundation`, `vedanta-epistemology`, `upanishadic-core`) wait only for their human review.
+
 ## 2026-11-30 — `cosmology-creation` 0.7.4: human-verified, the ninth bundle at Level 3
 
 **The human verifier reviewed all 38 `cosmology-creation` documents and recorded `verified:` on each. `verified(human:)` moves 242/448 → 280/448; Level 3 moves 8/13 → 9/13.** Released as `bundle/cosmology-creation/v0.7.4`.

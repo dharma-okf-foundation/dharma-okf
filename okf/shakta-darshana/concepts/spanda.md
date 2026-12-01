@@ -1,7 +1,7 @@
 ---
 type: Concept
 bundle: shakta-darshana
-bundle_version: "0.8.2"
+bundle_version: "0.8.3"
 id: spanda
 title: "Spanda — स्पन्द"
 iast: "Spanda"
@@ -34,6 +34,9 @@ generated:
   by: guru/2026-07
   at: 2026-07-01T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-01T12:22:55-05:00
 sources:
   - id: spanda-karikas
     resource: references/spanda-karikas.md
