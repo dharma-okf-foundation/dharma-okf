@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Prakṛti"
+iast: "Prakṛti"
+devanagari: "प्रकृति"
 description: "The primordial material substrate from which all physical and psychological phenomena evolve — not nature, not matter."
 tags:
   - metaphysics
@@ -46,7 +48,7 @@ sources:
     title: "Yoga Sūtras of Patañjali"
 ---
 
-# Prakṛti
+# Prakṛti — प्रकृति
 
 **Not:** Nature, Matter, The material world, Mother Nature
 
@@ -54,13 +56,13 @@ sources:
 
 Prakṛti is the primordial, unmanifest substrate from which the entire phenomenal universe evolves — both physical AND psychological. In the Sāṃkhya framework, Prakṛti is constituted of three *guṇas* — *sattva* (luminosity/knowledge), *rajas* (activity/passion), and *tamas* (inertia/darkness). When the guṇas are in equilibrium, Prakṛti is unmanifest. When they are disturbed, creation begins.
 
-The evolution sequence from Prakṛti: first *Mahat/Buddhi* → *Ahaṃkāra* → *Manas* + *Indriyas* + *Tanmātras* → *Mahābhūtas*. All 24 tattvas of the manifest world are evolutes of Prakṛti.
+The evolution sequence from Prakṛti: first *Mahat/Buddhi* → *Ahaṃkāra* → *Manas* + *Indriyas* + *Tanmātras* → *Mahābhūtas*. The 23 tattvas of the manifest world are evolutes of Prakṛti.
 
-Critically, Prakṛti includes the MIND. [Manas](manas.md), [Buddhi](buddhi.md), [Ahankāra](ahankara.md) are all products of Prakṛti — they are material, not spiritual. Only [Ātman](atman.md)/Puruṣa is beyond Prakṛti.
+Critically, Prakṛti includes the MIND. [Manas](manas.md), [Buddhi](buddhi.md), [Ahaṃkāra](ahankara.md) are all products of Prakṛti — they are material, not spiritual. Only [Ātman](atman.md)/Puruṣa is beyond Prakṛti.
 
 ### The Recursive Nature of Prakṛti / Vikṛti
 
-Each evolute becomes the new "prakṛti" (material cause) for the next stage — *Vikṛti* (subsequent effect/evolute) is a relative term. Mahāt-Buddhi is the Vikṛti of unmanifest Prakṛti but the Prakṛti for Ahaṃkāra. This recursive self-generation is what makes the cosmos intelligible: every layer of reality has a cause, and the sequence terminates in unmanifest Prakṛti as the first material principle.
+Each evolute becomes the new "prakṛti" (material cause) for the next stage — *Vikṛti* (subsequent effect/evolute) is a relative term. Mahat-Buddhi is the Vikṛti of unmanifest Prakṛti but the Prakṛti for Ahaṃkāra. This recursive self-generation is what makes the cosmos intelligible: every layer of reality has a cause, and the sequence terminates in unmanifest Prakṛti as the first material principle.
 
 ### Modern Science Operates Within Prakṛti
 

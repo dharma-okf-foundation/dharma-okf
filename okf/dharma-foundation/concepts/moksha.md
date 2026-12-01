@@ -2,8 +2,10 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Mokṣa"
+iast: "Mokṣa"
+devanagari: "मोक्ष"
 description: "Liberation — the recognition that Ātman was never bound, ending the cycle of transmigration. Not salvation, not heaven."
-reception_note: "Present moksha as liberation through knowledge, not as 'salvation'; the salvation gloss is documented missionary lexicography (Serampore era; fixed by Monier-Williams 1899) addressed in the not: field and Error Genealogy."
+reception_note: "Present mokṣa as liberation through knowledge, not as 'salvation'; the salvation gloss is documented missionary lexicography (Serampore era; fixed by Monier-Williams 1899) addressed in the not: field and Error Genealogy."
 tags:
   - metaphysics
   - liberation
@@ -60,7 +62,7 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Mokṣa
+# Mokṣa — मोक्ष
 
 **Not:** Salvation, Heaven, Enlightenment (New Age usage), Nirvana (related but distinct — Buddhism), Kaivalya (a specific type of mokṣa — not a synonym)
 
@@ -105,7 +107,7 @@ Mokṣa is like waking up from a dream. In the dream, you ran, suffered, fought,
 1. [Vivekacūḍāmaṇi](../references/vivekachudamani.md), [Kaṭha Upaniṣad](../references/katha-upanishad.md), [Muṇḍaka Upaniṣad](../references/mundaka-upanishad.md)
 2. [Brahma Sūtras](../references/brahma-sutras.md) 4.4 (on liberation)
 3. [Bhagavad Gītā](../references/bhagavad-gita.md) chapters 2, 13, 18
-4. Srimad Bhāgavatam 11.9.18 (Bhagavān as Kaivalya personified)
+4. Śrīmad Bhāgavatam 11.9.18 (Bhagavān as Kaivalya personified)
 
 ## Error Genealogy
 

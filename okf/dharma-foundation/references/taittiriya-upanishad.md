@@ -2,7 +2,7 @@
 type: Reference
 bundle_version: "0.1.5"
 title: "Taittirīya Upaniṣad"
-description: "A Yajurveda Upaniṣad teaching the five sheaths (pañcakośa) and Brahman as Sat-Chit-Ānanda."
+description: "A Yajurveda Upaniṣad teaching the five sheaths (pañcakośa) and Brahman as Sat-Cit-Ānanda."
 tags:
   - primary-source
   - Upanishad
@@ -25,4 +25,4 @@ An Upaniṣad of the Kṛṣṇa Yajurveda that lays out the five sheaths (pañc
 
 ## Why It Matters Here
 
-Cited for Brahman as Sat-Chit-Ānanda.
+Cited for Brahman as Sat-Cit-Ānanda.

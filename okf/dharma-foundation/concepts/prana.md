@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Prāṇa"
+iast: "Prāṇa"
+devanagari: "प्राण"
 description: "The life-force operating in five differentiated forms throughout the body and cosmos — not breath, not energy."
 tags:
   - sadhana
@@ -38,7 +40,7 @@ sources:
     title: "Praśna Upaniṣad"
 ---
 
-# Prāṇa
+# Prāṇa — प्राण
 
 **Not:** Breath, Energy, Life force (vague), Chi/Qi (similar but from a distinct tradition)
 

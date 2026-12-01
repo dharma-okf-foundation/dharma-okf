@@ -27,4 +27,4 @@ An anonymous Sanskrit text of haṭha yoga, framed as Śiva's teaching to Pārva
 
 ## Why It Matters Here
 
-Cited for Chakra: a haṭha-yoga account of the cakras that is independent of the Ṣaṭ-Cakra-Nirūpaṇa, and an early one.
+Cited for Cakra: a haṭha-yoga account of the cakras that is independent of the Ṣaṭ-Cakra-Nirūpaṇa, and an early one.

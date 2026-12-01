@@ -2,8 +2,10 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Yoga"
+iast: "Yoga"
+devanagari: "योग"
 description: "The complete eight-limbed science of union — not stretching, not exercise, not wellness."
-reception_note: "Present yoga as a discipline of mind whose home text is the Yoga Sutra, not as postural fitness; the exercise framing is a documented 20th-century export chain (Vivekananda 1896 -> physical culture -> global fitness) addressed in the not: field and Error Genealogy."
+reception_note: "Present yoga as a discipline of mind whose home text is the Yoga Sūtra, not as postural fitness; the exercise framing is a documented 20th-century export chain (Vivekananda 1896 -> physical culture -> global fitness) addressed in the not: field and Error Genealogy."
 tags:
   - sadhana
   - practice
@@ -16,7 +18,7 @@ not:
     why: "Reduces an eight-limbed science to physical activity; āsana is one part of one limb."
     instead: "Keep Yoga untranslated; gloss as the eight-limbed science of union."
   - term: "Stretching"
-    why: "Names a bodily movement; Yoga is chitta-vṛtti-nirodha, the cessation of mental modifications."
+    why: "Names a bodily movement; Yoga is citta-vṛtti-nirodha, the cessation of mental modifications."
   - term: "Wellness practice"
     why: "A modern lifestyle category; Yoga aims at union with the source, not at wellbeing as an end."
   - term: "Meditation (generic)"
@@ -48,13 +50,13 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Yoga
+# Yoga — योग
 
 **Not:** Exercise, Stretching, Wellness practice, Meditation (generic), Workout
 
 ## What It Actually Means
 
-Yoga is defined by Patañjali in the Yoga Sūtras (1.2) as *chitta-vṛtti-nirodha* — the cessation of the modifications of [Chitta](chitta.md). It is the complete science of yoking individual consciousness to its source in [Brahman](brahman.md).
+Yoga is defined by Patañjali in the Yoga Sūtras (1.2) as *citta-vṛtti-nirodha* — the cessation of the modifications of [Citta](chitta.md). It is the complete science of yoking individual consciousness to its source in [Brahman](brahman.md).
 
 The complete system is *Aṣṭāṅga Yoga* — eight limbs progressing from outer ethical discipline inward to pure consciousness:
 
@@ -69,7 +71,7 @@ The complete system is *Aṣṭāṅga Yoga* — eight limbs progressing from ou
 | 7 | **Dhyāna** | Unbroken Flow of Attention on One Object — [Meditation](dhyana.md) |
 | 8 | **Samādhi** | No Distinction between Object and Subject — unified consciousness |
 
-What the global fitness industry calls "yoga" is one-eighth of one limb (āsana) — the physical postures — stripped of the seven other limbs and the entire cosmological framework.
+What the global fitness industry calls "yoga" is one of the eight limbs (āsana) — the physical postures — stripped of the seven other limbs and the entire cosmological framework.
 
 The 3-step digestion: (1) Yoga was SEPARATED from Vedānta, [Karma](karma.md), and the dharmic worldview. (2) Its context was SCRUBBED — secularized into "stretching and wellness." (3) It was RE-CONTEXTUALIZED as a Western fitness practice, with dharmic sources erased.
 

@@ -2,8 +2,10 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Saṃsāra"
+iast: "Saṃsāra"
+devanagari: "संसार"
 description: "The beginningless cycle of birth, death, and rebirth driven by karma and sustained by ignorance."
-reception_note: "Present samsara as the beginningless cycle of conditioned existence, not as a punishment scheme attached to karma-as-fate; it inherits that distortion as a secondary node of the Blavatsky chain documented in the Error Genealogy."
+reception_note: "Present saṃsāra as the beginningless cycle of conditioned existence, not as a punishment scheme attached to karma-as-fate; it inherits that distortion as a secondary node of the Blavatsky chain documented in the Error Genealogy."
 tags:
   - metaphysics
   - transmigration
@@ -41,13 +43,13 @@ sources:
     title: "Bṛhadāraṇyaka Upaniṣad"
 ---
 
-# Saṃsāra
+# Saṃsāra — संसार
 
 **Not:** Reincarnation (in the Western New Age sense), The wheel of life (oversimplified), Worldly existence
 
 ## What It Actually Means
 
-Saṃsāra is the beginningless (*anādi*) cycle of transmigration — [Jīva](jiva.md) moving through countless embodiments driven by [Karma](karma.md) stored in [Chitta](chitta.md), sustained by [Māyā](maya.md). It encompasses all realms of existence — not just human birth but birth in any of the 14 [Lokas](loka.md).
+Saṃsāra is the beginningless (*anādi*) cycle of transmigration — [Jīva](jiva.md) moving through countless embodiments driven by [Karma](karma.md) stored in [Citta](chitta.md), sustained by [Māyā](maya.md). It encompasses all realms of existence — not just human birth but birth in any of the 14 [Lokas](loka.md).
 
 Saṃsāra is not "bad" in a moral sense — it is a natural condition that persists as long as ignorance (*avidyā*) persists. It ends permanently with [Mokṣa](moksha.md).
 

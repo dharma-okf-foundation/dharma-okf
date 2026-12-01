@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Akṣara"
+iast: "Akṣara"
+devanagari: "अक्षर"
 description: "The imperishable cosmic sound-letter — each Sanskrit phoneme is a primordial vibration with intrinsic reality."
 tags:
   - sound
@@ -35,7 +37,7 @@ sources:
     title: "Māheśvara Sūtras"
 ---
 
-# Akṣara
+# Akṣara — अक्षर
 
 **Not:** Letter, Alphabet character, Syllable
 

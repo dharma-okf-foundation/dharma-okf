@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Loka"
+iast: "Loka"
+devanagari: "लोक"
 description: "A plane of consciousness — not a physical location, not a planet, not a dimension."
 tags:
   - cosmology
@@ -40,7 +42,7 @@ sources:
     title: "Bhāgavata Purāṇa"
 ---
 
-# Loka
+# Loka — लोक
 
 **Not:** Planet, World, Dimension, Realm (fantasy)
 
@@ -48,7 +50,7 @@ sources:
 
 A Loka is a plane of consciousness — not a physical location in space. The Loka system is a map of consciousness states, not an astronomical chart. *Bhūloka* (the human earth plane) is the central hub.
 
-The 14-Loka hourglass model: ascending from Bhūloka are *Bhuvarloka, Svargaloka, Maharloka, Janoloka, Tapoloka,* and *Satyaloka* (the highest — realm of truth/[Brahman](brahman.md)). Descending are *Atala, Vitala, Sutala, Tālatala, Mahātala, Rasātala,* and *Pātāla* (the deepest).
+The 14-Loka hourglass model: ascending from Bhūloka are *Bhuvarloka, Svargaloka, Maharloka, Janoloka, Tapoloka,* and *Satyaloka* (the highest — realm of truth/[Brahman](brahman.md)). Descending are *Atala, Vitala, Sutala, Talātala, Mahātala, Rasātala,* and *Pātāla* (the deepest).
 
 A [Jīva](jiva.md) can access different Lokas based on [Karma](karma.md), spiritual development, and state of awareness. Elevation is upward (toward Brahman); degradation is downward (toward greater material entanglement). "It is not absolutely essential for a person to cast aside his physical body in order to gain access to Svarga" — one can experience higher Lokas by elevating consciousness to that level while living.
 

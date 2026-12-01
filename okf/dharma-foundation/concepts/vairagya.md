@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Vairāgya"
+iast: "Vairāgya"
+devanagari: "वैराग्य"
 description: "Non-attachment as an inner quality — indifference to worldly possessions and fame — not renunciation of the world."
 tags:
   - prerequisites
@@ -44,7 +46,7 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Vairāgya
+# Vairāgya — वैराग्य
 
 **Not:** Renunciation, Detachment, Dispassion, Asceticism
 

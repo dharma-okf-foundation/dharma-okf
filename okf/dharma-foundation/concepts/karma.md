@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Karma"
+iast: "Karma"
+devanagari: "कर्म"
 description: "The precise law of action and consequence operating across multiple lifetimes — not fate, not punishment, not cosmic reward."
 reception_note: "Present karma as an impersonal law of action and consequence with preserved agency, not as fate or cosmic retribution; the retribution framing is a documented Theosophical recasting (Blavatsky 1889) addressed in the not: field and Error Genealogy."
 tags:
@@ -53,27 +55,27 @@ sources:
     title: "Yoga Sūtras of Patañjali"
 ---
 
-# Karma
+# Karma — कर्म
 
 **Not:** Fate, Destiny, Cosmic justice, "What goes around comes around", Punishment/reward, physical motion (Vaiśeṣika)
 
 ## What It Actually Means
 
-Karma is the precise mechanism by which every action — physical, verbal, and mental — creates *saṃskāras* (impressions) stored in [Chitta](chitta.md) that shape future experience across lifetimes. It is not a system of reward and punishment administered by an external judge. It is an impersonal law — as mechanical as gravity, as precise as chemistry.
+Karma is the precise mechanism by which every action — physical, verbal, and mental — creates *saṃskāras* (impressions) stored in [Citta](chitta.md) that shape future experience across lifetimes. It is not a system of reward and punishment administered by an external judge. It is an impersonal law — as mechanical as gravity, as precise as chemistry.
 
-Three types operate simultaneously: *Sañchita* (the total accumulated storehouse from all past lives), *Prārabdha* (the portion allocated to this current life — already "ripening"), and *Kriyamāna* / *Āgāmi* (karma being created right now by current actions).
+Three types operate simultaneously: *Sañcita* (the total accumulated storehouse from all past lives), *Prārabdha* (the portion allocated to this current life — already "ripening"), and *Kriyamāṇa* / *Āgāmi* (karma being created right now by current actions).
 
 Karma is NOT sin. Sin in Abrahamic theology is a moral offense against God requiring divine forgiveness. Karma is cause-and-effect — no offense, no judge, no forgiveness needed. A burnt hand is not "punished" by the fire; it encountered a natural consequence. Karma operates the same way at the moral-experiential level.
 
 ## Why the Substitutes Fail
 
-**"Fate"** implies predetermination with no agency. Karma explicitly preserves free will — *Prārabdha* shapes the field, but *Kriyamāna* (your current actions) shapes the future. You are never "fated."
+**"Fate"** implies predetermination with no agency. Karma explicitly preserves free will — *Prārabdha* shapes the field, but *Kriyamāṇa* (your current actions) shapes the future. You are never "fated."
 
 **"What goes around comes around"** trivializes a precise multi-life mechanism into a bumper sticker. It also implies same-life return, which karma does not require — consequences may ripen across many lifetimes.
 
 ## Audience Metaphor
 
-Karma is like compound interest on a cosmic bank account — every action is a deposit or withdrawal. The balance carries over when you "close" one account (death) and "open" another (rebirth). *Prārabdha* is this life's opening balance. *Kriyamāna* is what you're depositing right now. [Mokṣa](moksha.md) is closing the account permanently.
+Karma is like compound interest on a cosmic bank account — every action is a deposit or withdrawal. The balance carries over when you "close" one account (death) and "open" another (rebirth). *Prārabdha* is this life's opening balance. *Kriyamāṇa* is what you're depositing right now. [Mokṣa](moksha.md) is closing the account permanently.
 
 ## Citations
 

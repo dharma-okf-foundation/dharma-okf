@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Dhyāna"
+iast: "Dhyāna"
+devanagari: "ध्यान"
 description: "The seventh limb of Aṣṭāṅga Yoga — sustained meditative absorption on a single object — not generic meditation."
 tags:
   - sadhana
@@ -40,7 +42,7 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Dhyāna
+# Dhyāna — ध्यान
 
 **Not:** Meditation (generic), Mindfulness, Contemplation, Relaxation
 

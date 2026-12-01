@@ -2,7 +2,7 @@
 type: Reference
 bundle_version: "0.1.5"
 title: "Yoga Sūtras of Patañjali"
-description: "The 196 aphorisms that define classical yoga as chitta-vṛtti-nirodha and lay out the eight limbs (aṣṭāṅga)."
+description: "The 196 aphorisms that define classical yoga as citta-vṛtti-nirodha and lay out the eight limbs (aṣṭāṅga)."
 tags:
   - primary-source
   - Yoga
@@ -22,8 +22,8 @@ okf_profile: "dharma-okf/1.0"
 
 ## What It Is
 
-A set of 196 terse aphorisms compiled by Patañjali, the root text of the Pātañjala Yoga darśana. It defines yoga as the stilling of the modifications of chitta and systematizes practice into eight limbs culminating in samādhi.
+A set of 196 terse aphorisms compiled by Patañjali, the root text of the Pātañjala Yoga darśana. It defines yoga as the stilling of the modifications of citta and systematizes practice into eight limbs culminating in samādhi.
 
 ## Why It Matters Here
 
-The source for the bundle's treatment of Yoga, Dhyāna, Samādhi, Chitta, and Vairāgya.
+The source for the bundle's treatment of Yoga, Dhyāna, Samādhi, Citta, and Vairāgya.

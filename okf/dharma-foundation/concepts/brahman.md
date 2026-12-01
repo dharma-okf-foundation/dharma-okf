@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Brahman"
+iast: "Brahman"
+devanagari: "ब्रह्मन्"
 description: "The absolute, non-dual reality — infinite existence-consciousness-bliss that is the ground of all that exists. Not God, not The Absolute."
 tags:
   - metaphysics
@@ -15,13 +17,13 @@ darshana:
 not:
   - term: "God"
     why: "The Abrahamic God is a personal creator separate from and judging creation; Brahman is not separate from creation but the reality that appears as it."
-    instead: "Keep Brahman untranslated; gloss as non-dual Sat-Chit-Ānanda, the ground of all."
+    instead: "Keep Brahman untranslated; gloss as non-dual Sat-Cit-Ānanda, the ground of all."
   - term: "The Absolute (philosophical)"
     why: "A bloodless abstraction; Brahman is the most concrete reality there is (sarvam khalv idam brahma)."
   - term: "Universal consciousness"
     why: "Implies a cosmic mind among other things; Brahman is the non-dual ground, not one entity within the universe."
   - term: "The Divine"
-    why: "Vaguely theistic; collapses the precise Sat-Chit-Ānanda definition into sentiment."
+    why: "Vaguely theistic; collapses the precise Sat-Cit-Ānanda definition into sentiment."
   - term: "Monotheism"
     why: "A theological category positing one God separate from creation; Brahman is non-dual (advaya), not a single separate deity."
   - term: "Pantheism"
@@ -56,20 +58,20 @@ sources:
     title: "Vivekacūḍāmaṇi"
 ---
 
-# Brahman
+# Brahman — ब्रह्मन्
 
 **Not:** God, The Absolute, Universal consciousness, The Divine, Monotheism, Pantheism
 
 ## What It Actually Means
 
-Brahman is *Sat-Chit-Ānanda* — infinite existence (*sat*), infinite consciousness (*chit*), infinite bliss (*ānanda*). It is not a being who created the world; it is the reality of which the world is an appearance. Brahman is both the material cause and the efficient cause of the universe — the spider that spins the web out of its own substance.
+Brahman is *Sat-Cit-Ānanda* — infinite existence (*sat*), infinite consciousness (*cit*), infinite bliss (*ānanda*). It is not a being who created the world; it is the reality of which the world is an appearance. Brahman is both the material cause and the efficient cause of the universe — the spider that spins the web out of its own substance.
 
 There is only one ultimate reality (*tattva*), but it manifests in three ways depending on the depth of the devotee's inquiry:
 
 | Manifestation | Nature | Attained By |
 |---|---|---|
 | **Bhagavān** | Fully determinate — personal, relational, with transcendental attributes | Bhakti Yogi |
-| **Paramātmā** | Partially determinate — the inner witness, the cosmic self within all beings | Ashtānga Yogi |
+| **Paramātmā** | Partially determinate — the inner witness, the cosmic self within all beings | Aṣṭāṅga Yogī |
 | **Brahman** | Indeterminate — pure consciousness, beyond all attributes | Jñāna Yogi |
 
 These are not three different beings. They are three ways the same reality reveals itself.

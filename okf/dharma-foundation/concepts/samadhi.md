@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Samādhi"
+iast: "Samādhi"
+devanagari: "समाधि"
 description: "Total absorption where the meditator, the object, and the act of meditation dissolve into unity — not trance."
 tags:
   - sadhana
@@ -45,7 +47,7 @@ sources:
     title: "Māṇḍūkya Upaniṣad"
 ---
 
-# Samādhi
+# Samādhi — समाधि
 
 **Not:** Trance, Ecstasy, Altered state, Deep meditation
 

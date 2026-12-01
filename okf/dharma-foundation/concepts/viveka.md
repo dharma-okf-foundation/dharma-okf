@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Viveka"
+iast: "Viveka"
+devanagari: "विवेक"
 description: "The technical discrimination between the eternal (nitya) and the transient (anitya) — not mere discernment."
 tags:
   - prerequisites
@@ -38,7 +40,7 @@ sources:
     title: "Vivekacūḍāmaṇi"
 ---
 
-# Viveka
+# Viveka — विवेक
 
 **Not:** Discernment, Good judgment, Wisdom, Discrimination (everyday sense)
 
@@ -46,7 +48,7 @@ sources:
 
 Viveka is the technical ability to discriminate between *nitya* (eternal, unchanging — [Ātman](atman.md)/[Brahman](brahman.md)) and *anitya* (transient, changing — everything in [Prakṛti](prakriti.md)). It is not everyday good judgment about which job to take or which restaurant to choose. It is the foundational capacity to see through the appearance of reality to what is actually real.
 
-Paired with [Vairāgya](vairagya.md) as the two primary prerequisites (*sādhana-catuṣṭaya*) for *Jñāna-yoga* — the path of Self-knowledge. Without Viveka, spiritual study remains intellectual entertainment; with Viveka, it becomes a path to [Mokṣa](moksha.md).
+Paired with [Vairāgya](vairagya.md) as the first two of the four prerequisites (*sādhana-catuṣṭaya*) for *Jñāna-yoga* — the path of Self-knowledge. Without Viveka, spiritual study remains intellectual entertainment; with Viveka, it becomes a path to [Mokṣa](moksha.md).
 
 ## Why "Discernment" Fails
 

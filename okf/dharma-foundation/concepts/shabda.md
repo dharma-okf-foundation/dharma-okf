@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Śabda"
+iast: "Śabda"
+devanagari: "शब्द"
 description: "Sound as a valid means of knowledge — and the theory that sound and meaning are undifferentiated in their unmanifest essence."
 tags:
   - sound
@@ -38,7 +40,7 @@ sources:
     title: "Brahma Sūtras"
 ---
 
-# Śabda
+# Śabda — शब्द
 
 **Not:** Word, Sound (physical), Verbal testimony (reductive)
 
@@ -46,7 +48,7 @@ sources:
 
 Śabda operates at two levels. As an *epistemological* term, Śabda is one of the valid means of knowledge (*pramāṇa*) — specifically, the testimony of the Vedas, which is *apauruṣeya* (not authored by any human being). This is fundamentally different from "authority" or "testimony" in Western epistemology, which always depends on human credibility.
 
-At the deeper *metaphysical* level, Śabda embodies the theory that sound (*dhvani*) and meaning (*artha*) are undifferentiated in their unmanifest essence — *Śabda-Brahman*. Sanskrit grammarians understood that at the *madhyamā* (undifferentiated) level, sound and meaning are one. The very structure of Sanskrit ensures sound and meaning cannot be arbitrarily separated.
+At the deeper *metaphysical* level, Śabda embodies the theory that sound (*dhvani*) and meaning (*artha*) are undifferentiated in their unmanifest essence — *Śabda-Brahman*. Sanskrit grammarians understood that at the *paśyantī* (undifferentiated) level, sound and meaning are one. The very structure of Sanskrit ensures sound and meaning cannot be arbitrarily separated.
 
 ### The Four Levels of Vāk
 

@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Jīva"
+iast: "Jīva"
+devanagari: "जीव"
 description: "The individual conscious being — Ātman conditioned by its embodiment through Māyā — not the soul."
 tags:
   - metaphysics
@@ -46,7 +48,7 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Jīva
+# Jīva — जीव
 
 **Not:** Soul, Individual soul, Person, Living being (biological)
 
@@ -63,20 +65,20 @@ Two categories of jīva:
 | **Nityamukta-s** | Eternally free ātmā-s — never conditioned, engaged in sevā of Bhagavān in the transcendental realm; include avatāras |
 | **Baddha-s (jīva-s)** | Conditioned ātmā-s caught in material bondage — *anādibaddha* (beginninglessly bound), but their bondage has an end |
 
-### The Structure of Jīva (Figure 8)
+### The Structure of Jīva
 
 The jīva is not just the body or the ego. Its full architecture:
 
 ```
 ĀTMĀ (central flame — pure consciousness)
-  └── surrounded by: Buddhi · Ahankāra · Manas · Chitta
+  └── surrounded by: Buddhi · Ahaṃkāra · Manas · Citta
         └── ANTAḤKARAṆA (inner instrument complex)
               └── SŪKṢMA ŚARĪRA (subtle body)
                     ├── Jñānendriya-s (cognitive instruments)
                     └── Karmendriya-s (active instruments)
 STHŪLA ŚARĪRA (gross/physical body)
 
-Chitta → Karma (accumulated impressions generate future karma)
+Citta → Karma (accumulated impressions generate future karma)
 ```
 
 The jīva forgets its true nature and wrongly identifies with the body, manas, and buddhi. It superimposes bodily characteristics (gender, nationality, religion, age) on the Ātmā. **All social conflicts ultimately trace back to this misidentification.**

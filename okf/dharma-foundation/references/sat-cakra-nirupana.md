@@ -25,4 +25,4 @@ okf_profile: "dharma-okf/1.0"
 
 ## Why It Matters Here
 
-Cited for Chakra: it is the Sanskrit source for petals carrying akṣaras, and the source that the 1919 English reception reworked (see the Error Genealogy in the Chakra concept).
+Cited for Cakra: it is the Sanskrit source for petals carrying akṣaras, and the source that the 1919 English reception reworked (see the Error Genealogy in the Cakra concept).

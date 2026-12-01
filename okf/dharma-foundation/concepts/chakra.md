@@ -1,9 +1,11 @@
 ---
 type: Concept
 bundle_version: "0.1.5"
-title: "Chakra"
+title: "Cakra"
+iast: "Cakra"
+devanagari: "चक्र"
 description: "Centers of consciousness mapped to Sanskrit syllabic vibrations — not energy centers, not metaphors."
-reception_note: "Present chakra as the subtle-body map of tantric sadhana texts, not as the modern 'energy healing' schema; the awaken-able-energy framing is a documented 1919-onward distortion (Avalon -> Jung -> human-potential movement) addressed in the not: field and Error Genealogy."
+reception_note: "Present cakra as the subtle-body map of tantric sādhana texts, not as the modern 'energy healing' schema; the awaken-able-energy framing is a documented 1919-onward distortion (Avalon -> Jung -> human-potential movement) addressed in the not: field and Error Genealogy."
 tags:
   - cosmology
   - consciousness
@@ -14,12 +16,12 @@ darshana:
   - Tantra
 not:
   - term: "Energy center"
-    why: "Energy is a material, insentient quantity; a Chakra is a center of consciousness, each corresponding to an entire Loka."
-    instead: "Keep Chakra untranslated; gloss as a center of consciousness tied to a Loka."
+    why: "Energy is a material, insentient quantity; a Cakra is a center of consciousness, each corresponding to an entire Loka."
+    instead: "Keep Cakra untranslated; gloss as a center of consciousness tied to a Loka."
   - term: "Spiritual vortex"
-    why: "A vague New Age image; a Chakra's petals are specific Akṣara vibrations summing to its Mantra."
+    why: "A vague New Age image; a Cakra's petals are specific Akṣara vibrations summing to its Mantra."
   - term: "Metaphorical concept"
-    why: "Treats Chakras as mere symbols; they are precise loci bridging Loka cosmology, Mantra, and the physiology of consciousness."
+    why: "Treats Cakras as mere symbols; they are precise loci bridging Loka cosmology, Mantra, and the physiology of consciousness."
 related:
   - loka.md
   - prana.md
@@ -41,21 +43,21 @@ sources:
     title: "Śiva Saṃhitā"
 ---
 
-# Chakra
+# Cakra — चक्र
 
 **Not:** Energy center, Spiritual vortex, Metaphorical concept
 
 ## What It Actually Means
 
-Each Chakra represents a particular form of *consciousness* — not an "energy center" (a material, insentient concept with no well-defined connection to consciousness). Each Chakra corresponds to a [Loka](loka.md) — the rise of *Kuṇḍalinī Śakti* brings the consciousness of the associated Loka.
+Each Cakra represents a particular form of *consciousness* — not an "energy center" (a material, insentient concept with no well-defined connection to consciousness). Each Cakra corresponds to a [Loka](loka.md) — the rise of *Kuṇḍalinī Śakti* brings the consciousness of the associated Loka.
 
-Each Chakra's petals represent Sanskrit syllabic sound vibrations ([Akṣara](akshara.md)) — the sum of all syllabic sounds in the petals IS the [Mantra](mantra.md) of that Chakra. The Chakra system is thus a bridge between the cosmology of Lokas, the science of Mantra, and the physiology of consciousness.
+Each Cakra's petals represent Sanskrit syllabic sound vibrations ([Akṣara](akshara.md)) — the sum of all syllabic sounds in the petals IS the [Mantra](mantra.md) of that Cakra. The Cakra system is thus a bridge between the cosmology of Lokas, the science of Mantra, and the physiology of consciousness.
 
-### The Seven Chakras (Ascending)
+### The Seven Cakras (Ascending)
 
 Kuṇḍalinī Śakti ascends from Mūlādhāra (root) toward Sahasrāra (crown):
 
-| # | Chakra | Location |
+| # | Cakra | Location |
 |---|---|---|
 | 7 (highest) | **Sahasrāra** | Crown |
 | 6 | **Ājñā** | Third Eye / Between the eyebrows |
@@ -69,11 +71,11 @@ The ascent moves from Mūlādhāra (earth element, instinct, base consciousness)
 
 ## Why "Energy Center" Fails
 
-"Calling chakras merely 'energy centers' is a gross trivialization of their profound meaning" (RM). "Energy" in Western usage is a physical, measurable, material quantity. Chakras are centers of consciousness — each representing an entire plane of reality. Reducing them to "energy centers" is like calling a university "a building" — technically it has a building, but that's not what it IS.
+"Calling cakras merely 'energy centers' is a gross trivialization of their profound meaning" (RM). "Energy" in Western usage is a physical, measurable, material quantity. Cakras are centers of consciousness — each representing an entire plane of reality. Reducing them to "energy centers" is like calling a university "a building" — technically it has a building, but that's not what it IS.
 
 ## Audience Metaphor
 
-Each Chakra is like a different app on your consciousness — each with its own interface, capabilities, and connection to a different dimension of reality. The Western "energy center" interpretation is like describing your phone as "a rectangle with a battery." Technically true, profoundly insufficient.
+Each Cakra is like a different app on your consciousness — each with its own interface, capabilities, and connection to a different dimension of reality. The Western "energy center" interpretation is like describing your phone as "a rectangle with a battery." Technically true, profoundly insufficient.
 
 ## Citations
 

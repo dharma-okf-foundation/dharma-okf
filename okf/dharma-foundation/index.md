@@ -66,8 +66,8 @@ This bundle preserves 25 foundational concepts as **non-translatable vocabulary 
 ### Vedic Psychology (Antaḥkaraṇa)
 - [Manas](concepts/manas.md) — The feeling-doubting mind interface
 - [Buddhi](concepts/buddhi.md) — The decisive intelligence faculty
-- [Ahankāra](concepts/ahankara.md) — The self-arrogating principle
-- [Chitta](concepts/chitta.md) — The storehouse of impressions across lifetimes
+- [Ahaṃkāra](concepts/ahankara.md) — The self-arrogating principle
+- [Citta](concepts/chitta.md) — The storehouse of impressions across lifetimes
 - [Jīva](concepts/jiva.md) — The individual conscious being in embodiment
 
 ### Sādhana (Spiritual Practice)
@@ -88,14 +88,14 @@ This bundle preserves 25 foundational concepts as **non-translatable vocabulary 
 
 ### Cosmological Framework
 - [Loka](concepts/loka.md) — Planes of consciousness, not physical locations
-- [Chakra](concepts/chakra.md) — Centers of consciousness mapped to Sanskrit syllables
+- [Cakra](concepts/chakra.md) — Centers of consciousness mapped to Sanskrit syllables
 
 ## What This Bundle Does Not Claim
 
 Read this before consuming any concept file.
 
-1. **Not a practice manual.** Where a term names a practice (yoga, chakra, mantra, dhyāna), the entry describes what the term means and how the traditions classify it; it contains no technique and no guidance for inducing any experience.
-2. **Not a health or therapy resource.** Chakra and prāṇa are documented as subtle-body vocabulary of sādhanā texts; nothing here supports "energy healing" claims made under those banners.
+1. **Not a practice manual.** Where a term names a practice (yoga, cakra, mantra, dhyāna), the entry describes what the term means and how the traditions classify it; it contains no technique and no guidance for inducing any experience.
+2. **Not a health or therapy resource.** Cakra and prāṇa are documented as subtle-body vocabulary of sādhanā texts; nothing here supports "energy healing" claims made under those banners.
 3. **Not an adjudication of truth-claims.** Where darśanas differ (for example over māyā or mokṣa), the difference is documented, not resolved.
 4. **Not a ranking of traditions.** The `not:` fields correct documented mistranslations; they rank no religion and diminish no other tradition.
 

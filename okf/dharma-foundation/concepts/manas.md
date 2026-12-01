@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Manas"
+iast: "Manas"
+devanagari: "मनस्"
 description: "The feeling-doubting mind interface that qualifies every perception with like or dislike — not the mind."
 tags:
   - vedic-psychology
@@ -40,7 +42,7 @@ sources:
     title: "Sāṃkhya Kārikā"
 ---
 
-# Manas
+# Manas — मनस्
 
 **Not:** Mind, Emotional mind, Heart (metaphorical)
 
@@ -54,7 +56,7 @@ Critically, Manas is *insentient* (*jaḍa*) by nature. It does not generate con
 
 ## Why "Mind" Fails
 
-"Mind" in English encompasses everything from perception to reasoning to memory to emotion. In Vedic psychology, these functions are distributed across four distinct instruments: Manas (feeling/doubting), [Buddhi](buddhi.md) (deciding), [Ahankāra](ahankara.md) (self-identifying), and [Chitta](chitta.md) (remembering). Calling Manas "the mind" collapses a precision instrument into a blunt category.
+"Mind" in English encompasses everything from perception to reasoning to memory to emotion. In Vedic psychology, these functions are distributed across four distinct instruments: Manas (feeling/doubting), [Buddhi](buddhi.md) (deciding), [Ahaṃkāra](ahankara.md) (self-identifying), and [Citta](chitta.md) (remembering). Calling Manas "the mind" collapses a precision instrument into a blunt category.
 
 ## Audience Metaphor
 

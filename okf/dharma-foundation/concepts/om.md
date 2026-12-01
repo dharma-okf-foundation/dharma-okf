@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Om / Praṇava / Omkāra"
+iast: "Om / Praṇava / Omkāra"
+devanagari: "ॐ / प्रणव / ओंकार"
 description: "The primordial sound identical with Brahman — Śabda Brahman — not Amen, not a universal sound equivalent."
 tags:
   - sound
@@ -42,7 +44,7 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Om / Praṇava / Omkāra
+# Om / Praṇava / Omkāra — ॐ / प्रणव / ओंकार
 
 **Not:** Amen, Ameen, Any "universal sound" equivalent, Sacred syllable (reductive)
 

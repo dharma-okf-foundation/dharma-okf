@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Buddhi"
+iast: "Buddhi"
+devanagari: "बुद्धि"
 description: "The decisive intelligence faculty that determines action by comparing present perception with stored experience — not intellect."
 tags:
   - vedic-psychology
@@ -45,13 +47,13 @@ sources:
     title: "Bhagavad Gītā"
 ---
 
-# Buddhi
+# Buddhi — बुद्धि
 
 **Not:** Intellect, Reason, Intelligence (general), Wisdom
 
 ## What It Actually Means
 
-Buddhi is the decisive faculty within *Antaḥkaraṇa* — it receives input from [Manas](manas.md), compares it against past impressions stored in [Chitta](chitta.md), and makes a determination. The cognitive sequence: (1) senses report an object → (2) Manas generates like/dislike → (3) [Ahankāra](ahankara.md) self-arrogates the knowledge ("I know this") → (4) Buddhi decides by comparing with stored impressions.
+Buddhi is the decisive faculty within *Antaḥkaraṇa* — it receives input from [Manas](manas.md), compares it against past impressions stored in [Citta](chitta.md), and makes a determination. The cognitive sequence: (1) senses report an object → (2) Manas generates like/dislike → (3) [Ahaṃkāra](ahankara.md) self-arrogates the knowledge ("I know this") → (4) Buddhi decides by comparing with stored impressions.
 
 Buddhi occupies the most powerful position — "all actions are initiated at its dictation." Yet Buddhi is also *insentient* by nature, only reflecting [Ātman](atman.md)'s consciousness. It is also *Mahat* — the first evolute of [Prakṛti](prakriti.md), cosmic intelligence before it individualizes.
 

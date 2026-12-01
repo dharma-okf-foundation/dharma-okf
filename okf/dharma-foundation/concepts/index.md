@@ -6,7 +6,7 @@ The 25 concept documents in this directory, in the order and groupings of the bu
 
 * [Ātman](atman.md) - The eternal, self-luminous witness-consciousness present in every form of life — not the soul, not the self, not the spirit.
 * [Brahman](brahman.md) - The absolute, non-dual reality — infinite existence-consciousness-bliss that is the ground of all that exists. Not God, not The Absolute.
-* [Māyā](maya.md) - The real and powerful Shakti of Brahman that simultaneously conceals ultimate reality and projects the phenomenal world — not mere illusion.
+* [Māyā](maya.md) - The real and powerful Śakti of Brahman that simultaneously conceals ultimate reality and projects the phenomenal world — not mere illusion.
 * [Dharma](dharma.md) - The cosmic ordering principle, ethical duty, and inherent nature of reality — the most untranslatable word in Sanskrit.
 * [Karma](karma.md) - The precise law of action and consequence operating across multiple lifetimes — not fate, not punishment, not cosmic reward.
 * [Mokṣa](moksha.md) - Liberation — the recognition that Ātman was never bound, ending the cycle of transmigration. Not salvation, not heaven.
@@ -17,8 +17,8 @@ The 25 concept documents in this directory, in the order and groupings of the bu
 
 * [Manas](manas.md) - The feeling-doubting mind interface that qualifies every perception with like or dislike — not the mind.
 * [Buddhi](buddhi.md) - The decisive intelligence faculty that determines action by comparing present perception with stored experience — not intellect.
-* [Ahankāra](ahankara.md) - The self-arrogating principle that creates the sense of 'I' and 'mine' — not ego in the Freudian sense.
-* [Chitta](chitta.md) - The storehouse of impressions (saṃskāras) that persists across lifetimes — not the unconscious mind.
+* [Ahaṃkāra](ahankara.md) - The self-arrogating principle that creates the sense of 'I' and 'mine' — not ego in the Freudian sense.
+* [Citta](chitta.md) - The storehouse of impressions (saṃskāras) that persists across lifetimes — not the unconscious mind.
 * [Jīva](jiva.md) - The individual conscious being — Ātman conditioned by its embodiment through Māyā — not the soul.
 
 ## Sādhana (Spiritual Practice)
@@ -43,4 +43,4 @@ The 25 concept documents in this directory, in the order and groupings of the bu
 ## Cosmological Framework
 
 * [Loka](loka.md) - A plane of consciousness — not a physical location, not a planet, not a dimension.
-* [Chakra](chakra.md) - Centers of consciousness mapped to Sanskrit syllabic vibrations — not energy centers, not metaphors.
+* [Cakra](chakra.md) - Centers of consciousness mapped to Sanskrit syllabic vibrations — not energy centers, not metaphors.

@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Mantra"
+iast: "Mantra"
+devanagari: "मन्त्र"
 description: "Vibrational sequences originating in the subtlest levels of existence — not chants, not prayers, not spells."
 tags:
   - sadhana
@@ -44,7 +46,7 @@ sources:
     title: "Yoga Sūtras of Patañjali"
 ---
 
-# Mantra
+# Mantra — मन्त्र
 
 **Not:** Chant, Prayer, Spell, Sacred syllable, Incantation, Affirmation
 

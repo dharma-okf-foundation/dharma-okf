@@ -2,7 +2,7 @@
 type: Reference
 bundle_version: "0.1.5"
 title: "Sāṃkhya Kārikā"
-description: "Īśvarakṛṣṇa's classical verse exposition of the Sāṃkhya darśana — Puruṣa, Prakṛti, the guṇas, and the 24 tattvas."
+description: "Īśvarakṛṣṇa's classical verse exposition of the Sāṃkhya darśana — Puruṣa, Prakṛti, the guṇas, and the 25 tattvas."
 tags:
   - primary-source
   - Samkhya
@@ -25,4 +25,4 @@ The earliest surviving systematic text of Sāṃkhya, ~72 verses by Īśvarakṛ
 
 ## Why It Matters Here
 
-The source for the bundle's treatment of Prakṛti, the antaḥkaraṇa (Manas, Buddhi, Ahankāra, Chitta), and the guṇas.
+The source for the bundle's treatment of Prakṛti, the antaḥkaraṇa (Manas, Buddhi, Ahaṃkāra, Citta), and the guṇas.

@@ -2,6 +2,8 @@
 type: Concept
 bundle_version: "0.1.5"
 title: "Ātman"
+iast: "Ātman"
+devanagari: "आत्मन्"
 description: "The eternal, self-luminous witness-consciousness present in every form of life — not the soul, not the self, not the spirit."
 tags:
   - metaphysics
@@ -55,7 +57,7 @@ sources:
     title: "Vivekacūḍāmaṇi"
 ---
 
-# Ātman
+# Ātman — आत्मन्
 
 **Not:** Soul, Self, Spirit, Inner being, Higher self
 
@@ -63,9 +65,9 @@ sources:
 
 Ātman is the eternal, all-pervading, self-luminous witness-consciousness (*sākṣī-caitanya*) that is the true nature of every being. It is not born, does not die, cannot be damaged, and is identical with [Brahman](brahman.md) in the Advaita Vedānta understanding.
 
-Ātman is *chetanā* — pure consciousness itself. It does not "have" consciousness the way a soul might "have" attributes. It IS consciousness. Key properties:
+Ātman is *cetanā* — pure consciousness itself. It does not "have" consciousness the way a soul might "have" attributes. It IS consciousness. Key properties:
 
-- **Sat-chit-ānanda**: eternal (*sat*), conscious (*chit*), free from suffering (*ānanda*)
+- **Sat-cit-ānanda**: eternal (*sat*), conscious (*cit*), free from suffering (*ānanda*)
 - **Self-luminous** (*svayam-prakāśa*): does not require anything else to know itself — like a lamp that needs no other light
 - **All-pervading** (*sarva-gataḥ*): present in all forms of life — plants, animals, microorganisms, without exception
 - **Beyond gender**: not male, female, or neuter
@@ -81,7 +83,7 @@ sources:
 
 *Aṃśa* does not mean a spatial fragment — Paramātmā admits no spatial division. Being an *aṃśa* means Jīvātman is totally supported by and dependent on Paramātmā.
 
-The Kaṭha Upaniṣad (1.3.3) maps the inner architecture: Ātman is the rider in the chariot, [Buddhi](buddhi.md) is the charioteer, [Manas](manas.md) is the reins, and the senses are the horses. Ātman is always the knower (*kṣetrajña*), never the known (*kṣetra*).
+The Kaṭha Upaniṣad (1.3.3–4) maps the inner architecture: Ātman is the rider in the chariot, [Buddhi](buddhi.md) is the charioteer, [Manas](manas.md) is the reins, and the senses are the horses. Ātman is always the knower (*kṣetrajña*), never the known (*kṣetra*).
 
 ## Why the Substitutes Fail
 

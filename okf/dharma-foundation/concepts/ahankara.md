@@ -1,7 +1,9 @@
 ---
 type: Concept
 bundle_version: "0.1.5"
-title: "Ahankāra"
+title: "Ahaṃkāra"
+iast: "Ahaṃkāra"
+devanagari: "अहंकार"
 description: "The self-arrogating principle that creates the sense of 'I' and 'mine' — not ego in the Freudian sense."
 tags:
   - vedic-psychology
@@ -12,14 +14,14 @@ darshana:
   - Sāṃkhya
 not:
   - term: "Ego (Freudian)"
-    why: "Freud's ego is a developmental construct mediating id and reality; Ahankāra is a cosmological evolute of Prakṛti present from embodiment, the very mechanism sustaining saṃsāra."
-    instead: "Keep Ahankāra untranslated; gloss as the I-making principle."
+    why: "Freud's ego is a developmental construct mediating id and reality; Ahaṃkāra is a cosmological evolute of Prakṛti present from embodiment, the very mechanism sustaining saṃsāra."
+    instead: "Keep Ahaṃkāra untranslated; gloss as the I-making principle."
   - term: "Self-identity"
-    why: "A neutral psychological term; Ahankāra is specifically the act of stamping I and mine onto every experience."
+    why: "A neutral psychological term; Ahaṃkāra is specifically the act of stamping I and mine onto every experience."
   - term: "Pride"
-    why: "Names one symptom; Ahankāra is the prior I-making principle, present even in humility."
+    why: "Names one symptom; Ahaṃkāra is the prior I-making principle, present even in humility."
   - term: "Narcissism"
-    why: "A pathology; Ahankāra is a universal faculty every sentient being is born with, not a disorder."
+    why: "A pathology; Ahaṃkāra is a universal faculty every sentient being is born with, not a disorder."
 related:
   - manas.md
   - buddhi.md
@@ -44,25 +46,25 @@ sources:
     title: "Vivekacūḍāmaṇi"
 ---
 
-# Ahankāra
+# Ahaṃkāra — अहंकार
 
 **Not:** Ego (Freudian), Self-identity, Pride, Narcissism
 
 ## What It Actually Means
 
-Ahankāra is the self-arrogating principle within *Antaḥkaraṇa* — the faculty that takes every perception and stamps it with "I" and "mine." It brings subjectivity into all bodily activities. Every experience becomes "MY experience." Every thought becomes "MY thought." This appropriation is Ahankāra's function.
+Ahaṃkāra is the self-arrogating principle within *Antaḥkaraṇa* — the faculty that takes every perception and stamps it with "I" and "mine." It brings subjectivity into all bodily activities. Every experience becomes "MY experience." Every thought becomes "MY thought." This appropriation is Ahaṃkāra's function.
 
-Unlike Freud's ego (which develops from infancy as the reality principle mediates between id and superego), Ahankāra is something every sentient being is born with — it is an evolute of [Prakṛti](prakriti.md), present from the moment of embodiment.
+Unlike Freud's ego (which develops from infancy as the reality principle mediates between id and superego), Ahaṃkāra is something every sentient being is born with — it is an evolute of [Prakṛti](prakriti.md), present from the moment of embodiment.
 
-Three types (Sāṃkhya): *Sāttvika* (oriented toward knowledge and good deeds), *Rājasika* (oriented toward aggressive domination and activity), and *Tāmasika* (oriented toward inertia and delusion). Yoga transforms the latter two into sāttvika before transcending Ahankāra itself. But even sāttvika Ahankāra binds — as Bhagavān Śrī Kṛṣṇa teaches, even the subtlest sense of "I am the doer of good" is still bondage.
+Three types (Sāṃkhya): *Sāttvika* (oriented toward knowledge and good deeds), *Rājasika* (oriented toward aggressive domination and activity), and *Tāmasika* (oriented toward inertia and delusion). Yoga transforms the latter two into sāttvika before transcending Ahaṃkāra itself. But even sāttvika Ahaṃkāra binds — as Bhagavān Śrī Kṛṣṇa teaches, even the subtlest sense of "I am the doer of good" is still bondage.
 
 ## Why "Ego" Fails
 
-Freud's ego is a developmental, psychological construct that mediates instinct and reality. Ahankāra is a cosmological principle — the third evolute of Prakṛti that creates the subject-object split in consciousness. Freud's ego serves mental health; Ahankāra is the very mechanism that sustains [Saṃsāra](samsara.md).
+Freud's ego is a developmental, psychological construct that mediates instinct and reality. Ahaṃkāra is a cosmological principle — the second evolute of Prakṛti, after Mahat (Buddhi), that creates the subject-object split in consciousness. Freud's ego serves mental health; Ahaṃkāra is the very mechanism that sustains [Saṃsāra](samsara.md).
 
 ## Audience Metaphor
 
-Ahankāra is like the watermark on every photo your phone takes — it stamps "MY PHOTO" on every image, whether you asked it to or not. You start believing you ARE the photographer. [Mokṣa](moksha.md) is realizing the light was always just passing through the lens; the watermark was added after the fact.
+Ahaṃkāra is like the watermark on every photo your phone takes — it stamps "MY PHOTO" on every image, whether you asked it to or not. You start believing you ARE the photographer. [Mokṣa](moksha.md) is realizing the light was always just passing through the lens; the watermark was added after the fact.
 
 ## Citations
 
