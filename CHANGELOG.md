@@ -2,6 +2,42 @@
 
 In-place change waves on `main`, newest first, per the contract in [VERSIONING.md](VERSIONING.md). Release tags remain immutable snapshots; this log covers what changes between them.
 
+## 2026-12-04 — `dharma-foundation` 0.1.6: human-verified, the eleventh bundle at Level 3
+
+**The human verifier reviewed all 42 `dharma-foundation` documents and recorded `verified:` on each. `verified(human:)` moves 318/448 → 360/448; Level 3 moves 10/13 → 11/13.** Released as `bundle/dharma-foundation/v0.1.6`.
+
+### Before the review
+
+A pre-read check of every file a reader sees, including the three index files, ran before the review page was published. With the verifier's approval its findings were corrected in a text-only commit, `37b0cf6` (VERSIONING.md change type 1):
+- statements that contradicted the bundle's own files: sound and meaning are one at *paśyantī*, not *madhyamā* (`shabda.md`, as its own table gives it); Ahaṃkāra is the second evolute of Prakṛti, after Mahat (`ahankara.md`); the *sādhana-catuṣṭaya* has four parts (`viveka.md`); Sāṃkhya counts 25 tattvas (`samkhya-karika.md`) and Prakṛti has 23 evolutes (`prakriti.md`); āsana is one of the eight limbs (`yoga.md`); a heading no longer points to a figure the file lacks (`jiva.md`); *Talātala* (`loka.md`); Kaṭha Upaniṣad 1.3.3–4 (`atman.md`);
+- diacritics restored (*Sat-Cit-Ānanda*, *Śakti*, *Aṣṭāṅga*, *Sañcita*, *Kriyamāṇa*, *Mahat*, *Śrīmad*, *yogaś citta-vṛtti-nirodhaḥ* and others) and five `reception_note` fields put in IAST;
+- the titles Ahaṃkāra, Citta and Cakra are now in IAST in the documents and the index files; file names, tags, ids and link targets are unchanged, and quoted modern forms ("chakra energy", Leadbeater's *The Chakras*, the G2 genealogy title) are kept;
+- the 25 Concepts carry `iast:` and `devanagari:` and the `# Title — देवनागरी` heading, as in the other twelve bundles.
+
+### The review
+
+Each of the 25 Concepts and 17 References was read against its text at `37b0cf6`, using the same blob-bound procedure as the ten releases before it. Confirmations ran between 13:28 and 13:49 (−05:00) on 2026-12-04. The review returned no change requests.
+
+Each block was **pasted by the verifier**, not written by tooling (§3.3). Tooling checked that every block's `by` and `at` equal the recorded decision, that every file is its reviewed text plus exactly those three lines, and that no line ending or byte-order mark changed. The check passed on 42 of 42 at the first run.
+
+### What changed
+
+| File | Substance |
+|---|---|
+| `okf/dharma-foundation/**` (42) | `verified:` block after `okf_profile:`, 3 lines each, by the verifier. `bundle_version` 0.1.5 → 0.1.6 |
+| `okf/dharma-foundation/index.md` | `bundle_version` 0.1.6 |
+| `PROFILE.md` | §5 Level 3 row **11 / 13**, from the checker; a paragraph recording the eleventh bundle closed; the note above the table reads 11/13 |
+| `okf/tests/test_profile_layer.py` | `VERIFIED_BUNDLES` adds `dharma-foundation`; `EXPECTED_LEVELS` and the bundle-version map updated. The gate logic is unchanged |
+| `README.md`, `VERSIONING.md` | Bundle row at 0.1.6; the new tag listed |
+
+### Proved, not argued
+
+`okf_validate --corpus --profile`: `dharma-foundation` ✓ at every level, **L3 11/13**, trust line `verified(human:) 360/448 · required set 360/448` · `okf_validate --strict` **0 fail / 0 warn** on all thirteen bundles · `okf_viz.py --check` **current** on all thirteen · `pytest okf/tests` **199 passed**.
+
+### Not in this release
+
+The other two bundles (`upanishadic-core`, `vedanta-epistemology`) wait only for their human review.
+
 ## 2026-12-01 — `shakta-darshana` 0.8.3: human-verified, the tenth bundle at Level 3
 
 **The human verifier reviewed all 38 `shakta-darshana` documents and recorded `verified:` on each. `verified(human:)` moves 280/448 → 318/448; Level 3 moves 9/13 → 10/13.** Released as `bundle/shakta-darshana/v0.8.3`.

@@ -1,6 +1,6 @@
 ---
 type: Reference
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Śiva Saṃhitā"
 description: "An anonymous Sanskrit text of haṭha yoga, taught by Śiva to Pārvatī, that sets out the subtle body, its cakras and nāḍīs, and the use of mantra; dated by Mallinson to about 1300-1500 CE."
 tags:
@@ -17,6 +17,9 @@ generated:
   by: guru/2026-11
   at: 2026-11-26T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:49:15-05:00
 ---
 
 # Śiva Saṃhitā

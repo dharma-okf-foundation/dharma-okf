@@ -1,6 +1,6 @@
 ---
 type: Reference
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Kaṭha Upaniṣad"
 description: "The dialogue of Naciketā and Yama; source of the chariot analogy of the Self and the faculties."
 tags:
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-24T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:45:57-05:00
 ---
 
 # Kaṭha Upaniṣad

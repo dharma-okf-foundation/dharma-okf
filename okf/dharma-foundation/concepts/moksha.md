@@ -1,6 +1,6 @@
 ---
 type: Concept
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Mokṣa"
 iast: "Mokṣa"
 devanagari: "मोक्ष"
@@ -44,6 +44,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-18T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:36:59-05:00
 sources:
   - id: vivekachudamani
     resource: references/vivekachudamani.md

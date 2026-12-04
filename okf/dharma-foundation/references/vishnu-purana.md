@@ -1,6 +1,6 @@
 ---
 type: Reference
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Viṣṇu Purāṇa"
 description: "One of the major Purāṇas; its second book sets out the seven upper spheres from Bhūloka to Satyaloka and the seven Pātālas below the earth."
 tags:
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-11
   at: 2026-11-26T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:48:38-05:00
 ---
 
 # Viṣṇu Purāṇa

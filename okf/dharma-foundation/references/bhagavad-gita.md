@@ -1,6 +1,6 @@
 ---
 type: Reference
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Bhagavad Gītā"
 description: "The 700-verse dialogue between Kṛṣṇa and Arjuna in the Mahābhārata that synthesizes the paths of karma, jñāna, and bhakti."
 tags:
@@ -16,6 +16,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-24T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:44:18-05:00
 ---
 
 # Bhagavad Gītā

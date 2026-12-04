@@ -1,6 +1,6 @@
 ---
 type: Concept
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Ahaṃkāra"
 iast: "Ahaṃkāra"
 devanagari: "अहंकार"
@@ -34,6 +34,9 @@ generated:
   by: guru/2026-06
   at: 2026-06-18T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:28:12-05:00
 sources:
   - id: samkhya-karika
     resource: references/samkhya-karika.md

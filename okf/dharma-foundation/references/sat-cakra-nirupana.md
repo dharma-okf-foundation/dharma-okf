@@ -1,6 +1,6 @@
 ---
 type: Reference
-bundle_version: "0.1.5"
+bundle_version: "0.1.6"
 title: "Ṣaṭ-Cakra-Nirūpaṇa"
 description: "Pūrṇānanda's sixteenth-century tantric description of the six cakras along the suṣumnā, each with its petals, letters, deity and element; the text Woodroffe translated in The Serpent Power (1919)."
 tags:
@@ -15,6 +15,9 @@ generated:
   by: guru/2026-11
   at: 2026-11-26T00:00:00Z
 okf_profile: "dharma-okf/1.0"
+verified:
+  by: human:sanjay@dharmaokf.foundation
+  at: 2026-12-04T13:49:40-05:00
 ---
 
 # Ṣaṭ-Cakra-Nirūpaṇa
